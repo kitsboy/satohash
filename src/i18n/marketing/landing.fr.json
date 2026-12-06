@@ -57,7 +57,7 @@
         "body": "Un nouveau tampon attend environ une heure. Pending n'est pas Confirmed. Conservez le fichier .ots avec le document original."
       },
       "court": {
-        "title": "Preuve recevable en justice",
+        "title": "Preuve vérifiable de manière indépendante",
         "body": "Les preuves Satohash sont des éléments de preuve indépendamment vérifiables de l'existence à un instant donné. Elles peuvent étayer un recours fondé sur des preuves au titre d'ESIGN, de l'UETA et d'eIDAS ; l'admissibilité et la valeur probante sont appréciées dans leur contexte."
       },
       "noMiddleman": {

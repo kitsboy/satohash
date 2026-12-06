@@ -57,7 +57,7 @@
         "body": "Un sello nuevo espera cerca de una hora. Pending no es Confirmed. Conserva el archivo .ots junto al documento original."
       },
       "court": {
-        "title": "Prueba válida en tribunales",
+        "title": "Evidencia verificable de forma independiente",
         "body": "Las pruebas de Satohash son evidencia de existencia en un momento, verificable de forma independiente. Pueden respaldar una confianza basada en evidencia conforme a ESIGN, UETA y eIDAS; la admisibilidad y el peso probatorio se deciden en contexto."
       },
       "noMiddleman": {

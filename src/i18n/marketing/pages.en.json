@@ -391,11 +391,11 @@
       },
       "eidas": {
         "term": "eIDAS",
-        "def": "Electronic Identification, Authentication and Trust Services — an EU regulation that sets standards for electronic signatures and timestamping. Satohash proofs are eIDAS-compatible."
+        "def": "Electronic Identification, Authentication and Trust Services — an EU regulation that sets standards for electronic signatures and timestamping. Satohash proofs may support evidence-based reliance under eIDAS; admissibility and weight are decided in context."
       },
       "esign": {
         "term": "ESIGN Act",
-        "def": "The United States federal law that establishes the legal validity of electronic signatures and records. Satohash proofs comply with ESIGN requirements."
+        "def": "The United States federal law that provides electronic-record form-neutrality. Satohash proofs may support evidence-based reliance under ESIGN; admissibility and weight are decided in context."
       },
       "blockTime": {
         "term": "Block Time",

@@ -250,7 +250,7 @@
         "diyOTS": false
       },
       "courtAdmissible": {
-        "label": "Formato válido em tribunal",
+        "label": "Formato verificável de forma independente",
         "satohash": true,
         "docuSign": true,
         "diyOTS": false
@@ -390,11 +390,11 @@
       },
       "eidas": {
         "term": "eIDAS",
-        "def": "Electronic Identification, Authentication and Trust Services — um regulamento da UE que define padrões para assinaturas eletrônicas e carimbo temporal. As provas Satohash são compatíveis com eIDAS."
+        "def": "Electronic Identification, Authentication and Trust Services — um regulamento da UE que define padrões para assinaturas eletrônicas e carimbo temporal. As provas Satohash podem sustentar uma confiança baseada em evidência ao abrigo da eIDAS; a admissibilidade e o valor probatório decidem-se em contexto."
       },
       "esign": {
         "term": "ESIGN Act",
-        "def": "A lei federal dos Estados Unidos que estabelece a validade legal de assinaturas e registros eletrônicos. As provas Satohash cumprem os requisitos da ESIGN."
+        "def": "A lei federal dos Estados Unidos que estabelece a neutralidade de forma dos registros eletrônicos. As provas Satohash podem sustentar uma confiança baseada em evidência ao abrigo da ESIGN; a admissibilidade e o valor probatório decidem-se em contexto."
       },
       "blockTime": {
         "term": "Block Time",
@@ -1386,7 +1386,7 @@
       },
       "crypto": {
         "title": "Líder de sistemas criptográficos",
-        "desc": "Liderar o desenvolvimento de implementações ZK-SHA256 e algoritmos avançados de travessia de caminhos Merkle para verificação de nível judicial."
+        "desc": "Liderar o desenvolvimento de implementações ZK-SHA256 e algoritmos avançados de travessia de caminhos Merkle para verificação criptográfica independente."
       },
       "ux": {
         "title": "Designer UX institucional",

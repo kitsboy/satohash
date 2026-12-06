@@ -57,7 +57,7 @@
         "body": "新的盖章大约等一小时。Pending 不是 Confirmed。请将 .ots 文件与原始文档一起保存。"
       },
       "court": {
-        "title": "法庭可用证据",
+        "title": "可独立验证的证据",
         "body": "Satohash 证明是可独立验证的存在时间证据。它们可为依据 ESIGN、UETA 和 eIDAS 的证据使用提供支持；可采性与证明力需结合具体情境判断。"
       },
       "noMiddleman": {

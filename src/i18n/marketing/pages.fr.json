@@ -250,7 +250,7 @@
         "diyOTS": false
       },
       "courtAdmissible": {
-        "label": "Format recevable en justice",
+        "label": "Format vérifiable de manière indépendante",
         "satohash": true,
         "docuSign": true,
         "diyOTS": false
@@ -390,7 +390,7 @@
       },
       "eidas": {
         "term": "eIDAS",
-        "def": "Electronic Identification, Authentication and Trust Services — règlement de l'UE qui définit les normes pour les signatures électroniques et l'horodatage. Les preuves Satohash sont compatibles eIDAS."
+        "def": "Electronic Identification, Authentication and Trust Services — règlement de l'UE qui définit les normes pour les signatures électroniques et l'horodatage. Les preuves Satohash peuvent étayer un recours fondé sur des preuves au titre d'eIDAS ; l'admissibilité et la valeur probante sont appréciées dans leur contexte."
       },
       "esign": {
         "term": "ESIGN Act",
@@ -1386,7 +1386,7 @@
       },
       "crypto": {
         "title": "Responsable systèmes cryptographiques",
-        "desc": "Diriger le développement des implémentations ZK-SHA256 et des algorithmes avancés de parcours Merkle pour une vérification de niveau judiciaire."
+        "desc": "Diriger le développement des implémentations ZK-SHA256 et des algorithmes avancés de parcours Merkle pour une vérification cryptographique indépendante."
       },
       "ux": {
         "title": "Designer UX institutionnel",

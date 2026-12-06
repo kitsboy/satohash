@@ -57,7 +57,7 @@
         "body": "Ein neuer Stempel wartet etwa eine Stunde. Pending ist nicht Confirmed. Bewahren Sie die .ots-Datei zusammen mit dem Originaldokument auf."
       },
       "court": {
-        "title": "Gerichtsfeste Beweise",
+        "title": "Unabhängig überprüfbare Belege",
         "body": "Satohash-Nachweise sind unabhängig überprüfbare Belege für die Existenz zu einem Zeitpunkt. Sie können eine evidenzbasierte Berufung auf ESIGN, UETA und eIDAS stützen; Zulässigkeit und Beweiswert werden im jeweiligen Kontext entschieden."
       },
       "noMiddleman": {

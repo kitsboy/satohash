@@ -250,7 +250,7 @@
         "diyOTS": false
       },
       "courtAdmissible": {
-        "label": "法庭认可格式",
+        "label": "可独立验证的格式",
         "satohash": true,
         "docuSign": true,
         "diyOTS": false
@@ -390,7 +390,7 @@
       },
       "eidas": {
         "term": "eIDAS",
-        "def": "Electronic Identification, Authentication and Trust Services——欧盟关于电子签名和时间戳标准的法规。Satohash 证明与 eIDAS 兼容。"
+        "def": "Electronic Identification, Authentication and Trust Services——欧盟关于电子签名和时间戳标准的法规。Satohash 证明可为依据 eIDAS 的证据使用提供支持；可采性与证明力需结合具体情况判断。"
       },
       "esign": {
         "term": "ESIGN Act",
@@ -1386,7 +1386,7 @@
       },
       "crypto": {
         "title": "密码学系统负责人",
-        "desc": "主导 ZK-SHA256 实现和高级 Merkle 路径遍历算法开发，实现法庭级验证。"
+        "desc": "主导 ZK-SHA256 实现和高级 Merkle 路径遍历算法开发，实现独立密码学验证。"
       },
       "ux": {
         "title": "机构 UX 设计师",

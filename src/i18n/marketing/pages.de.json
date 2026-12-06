@@ -250,7 +250,7 @@
         "diyOTS": false
       },
       "courtAdmissible": {
-        "label": "Gerichtsfestes Format",
+        "label": "Unabhängig überprüfbares Format",
         "satohash": true,
         "docuSign": true,
         "diyOTS": false
@@ -390,11 +390,11 @@
       },
       "eidas": {
         "term": "eIDAS",
-        "def": "Electronic Identification, Authentication and Trust Services — eine EU-Verordnung, die Standards für elektronische Signaturen und Zeitstempelung festlegt. Satohash-Nachweise sind eIDAS-kompatibel."
+        "def": "Electronic Identification, Authentication and Trust Services — eine EU-Verordnung, die Standards für elektronische Signaturen und Zeitstempelung festlegt. Satohash-Nachweise können eine evidenzbasierte Berufung auf eIDAS stützen; Zulässigkeit und Beweiswert werden im jeweiligen Kontext entschieden."
       },
       "esign": {
         "term": "ESIGN Act",
-        "def": "Das US-Bundesgesetz, das die rechtliche Gültigkeit elektronischer Signaturen und Aufzeichnungen festlegt. Satohash-Nachweise erfüllen die ESIGN-Anforderungen."
+        "def": "Das US-Bundesgesetz, das die Formneutralität elektronischer Aufzeichnungen festschreibt. Satohash-Nachweise können eine evidenzbasierte Berufung auf ESIGN stützen; Zulässigkeit und Beweiswert werden im jeweiligen Kontext entschieden."
       },
       "blockTime": {
         "term": "Block Time",
@@ -1386,7 +1386,7 @@
       },
       "crypto": {
         "title": "Leitung Kryptografie-Systeme",
-        "desc": "Leiten Sie die Entwicklung von ZK-SHA256-Implementierungen und fortgeschrittenen Merkle-Pfad-Traversierungsalgorithmen für gerichtsfeste Verifizierung."
+        "desc": "Leiten Sie die Entwicklung von ZK-SHA256-Implementierungen und fortgeschrittenen Merkle-Pfad-Traversierungsalgorithmen für unabhängige kryptografische Verifizierung."
       },
       "ux": {
         "title": "Institutioneller UX-Designer",

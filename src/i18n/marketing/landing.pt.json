@@ -57,7 +57,7 @@
         "body": "Um carimbo novo espera cerca de uma hora. Pending não é Confirmed. Guarde o arquivo .ots junto do documento original."
       },
       "court": {
-        "title": "Prova válida em tribunal",
+        "title": "Evidência verificável de forma independente",
         "body": "As provas Satohash são evidência de existência num momento, verificável de forma independente. Podem sustentar uma confiança baseada em evidência ao abrigo da ESIGN, UETA e eIDAS; a admissibilidade e o valor probatório decidem-se em contexto."
       },
       "noMiddleman": {

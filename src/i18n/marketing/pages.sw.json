@@ -250,7 +250,7 @@
         "diyOTS": false
       },
       "courtAdmissible": {
-        "label": "Muundo unaokubalika mahakamani",
+        "label": "Muundo unaoweza kuthibitishwa kwa njia huru",
         "satohash": true,
         "docuSign": true,
         "diyOTS": false
@@ -390,11 +390,11 @@
       },
       "eidas": {
         "term": "eIDAS",
-        "def": "Electronic Identification, Authentication and Trust Services — kanuni ya EU inayoweka viwango vya saini za kidijitali na kuweka muhuri wa muda. Uthibitisho wa Satohash unaendana na eIDAS."
+        "def": "Electronic Identification, Authentication and Trust Services — kanuni ya EU inayoweka viwango vya saini za kidijitali na kuweka muhuri wa muda. Uthibitisho wa Satohash unaweza kuunga mkono utegemezi wa kiushahidi chini ya eIDAS; upokeaji na uzito huamuliwa kwa muktadha."
       },
       "esign": {
         "term": "ESIGN Act",
-        "def": "Sheria ya shirikisho la Marekani inayoweka uhalali wa kisheria wa saini za kidijitali na rekodi. Uthibitisho wa Satohash unatii mahitaji ya ESIGN."
+        "def": "Sheria ya shirikisho la Marekani inayoweka usawa wa mfumo wa rekodi za kielektroniki. Uthibitisho wa Satohash unaweza kuunga mkono utegemezi wa kiushahidi chini ya ESIGN; upokeaji na uzito huamuliwa kwa muktadha."
       },
       "blockTime": {
         "term": "Block Time",
@@ -1386,7 +1386,7 @@
       },
       "crypto": {
         "title": "Kiongozi wa mifumo ya kriptografia",
-        "desc": "Ongoza maendeleo ya utekelezaji wa ZK-SHA256 na algoriti za hali ya juu za kupitia njia za Merkle kwa uthibitishaji wa kiwango cha mahakama."
+        "desc": "Ongoza maendeleo ya utekelezaji wa ZK-SHA256 na algoriti za hali ya juu za kupitia njia za Merkle kwa uthibitishaji huru wa kriptografia."
       },
       "ux": {
         "title": "Mbunifu wa UX wa taasisi",
