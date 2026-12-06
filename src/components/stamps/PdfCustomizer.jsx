@@ -246,7 +246,7 @@ export default function PdfCustomizer({ isOpen, onClose, contract, stampData }) 
         })
       }
 
-      const fname = `Satohash_CourtReady_${(contract?.title || 'Doc').replace(/\s+/g, '_')}_${Date.now()}.pdf`
+      const fname = `Satohash_ProofOfExistence_${(contract?.title || 'Doc').replace(/\s+/g, '_')}_${Date.now()}.pdf`
       doc.save(fname)
       toast.success('PDF exported', { description: fname })
       onClose()
@@ -290,10 +290,10 @@ export default function PdfCustomizer({ isOpen, onClose, contract, stampData }) 
               </div>
               <div>
                 <h2 className="text-[14px] font-black" style={{ color: 'var(--text-primary)' }}>
-                  Courtroom-Ready PDF Export
+                  Independently Verifiable PDF Export
                 </h2>
                 <p className="text-[10px]" style={{ color: 'var(--text-secondary)' }}>
-                  Customize your independently verifiable document package
+                  Customize your independently verifiable proof of existence package
                 </p>
               </div>
             </div>
@@ -421,7 +421,7 @@ export default function PdfCustomizer({ isOpen, onClose, contract, stampData }) 
                   className="text-[9px] leading-relaxed font-bold"
                   style={{ color: 'var(--text-secondary)' }}
                 >
-                  Formatted for digital evidence admissibility in most jurisdictions.
+                  Independently verifiable evidence of existence-at-a-time. Not a qualified electronic time stamp; admissibility and weight are decided in context.
                 </p>
               </div>
             </div>
