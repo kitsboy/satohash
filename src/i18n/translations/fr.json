@@ -48,7 +48,7 @@
     "promissory": "Billet à ordre",
     "consulting": "Contrat de conseil",
     "ip-assignment": "Cession de propriété intellectuelle",
-    "domain-notary": "Notaire de nom de domaine",
+    "domain-notary": "Preuve de propriété de nom de domaine",
     "web-archive": "Archive Snap & Stamp",
     "nda": "Accord de non-divulgation (NDA)",
     "will": "Testament",
@@ -189,7 +189,7 @@
     "zkPrivacyDetail": "Le fichier reste sur votre appareil. Nous ne gardons qu’une empreinte, donc nous ne voyons jamais le document. Nous ne proposons pas de caviardage sélectif.",
     "legallyBinding": "Force Juridique",
     "zkPrivacyPoint": "Le fichier reste sur l’appareil",
-    "legallyBindingDetail": "Dans de nombreuses juridictions, les preuves cryptographiques sont reconnues par des lois comme l'ESIGN Act (US) et l'eIDAS (UE). Ces cadres stipulent généralement qu'un document électronique ne doit pas être privé d'effet juridique au seul motif qu'il est sous forme électronique. Les horodatages blockchain offrent un niveau de preuve extrêmement élevé utilisable en justice pour contrer les allégations de falsification ou postdatage.",
+    "legallyBindingDetail": "Dans de nombreuses juridictions, la preuve cryptographique relève de lois comme l'ESIGN Act (États-Unis), l'UETA (États-Unis) et l'eIDAS (UE). Ces cadres stipulent généralement qu'un document électronique ne doit pas être privé d'effet juridique au seul motif qu'il est sous forme électronique. Un horodatage Bitcoin est une preuve d'existence à un instant donné, vérifiable de façon indépendante ; ce n'est pas un horodatage électronique qualifié, et l'admissibilité comme la valeur probante s'apprécient dans leur contexte. Consultez un conseil qualifié.",
     "legalDisclaimer": "Satohash fournit des preuves et des outils, pas de conseils juridiques. Les utilisateurs doivent consulter les lois locales et un avocat."
   },
   "legal": {
@@ -238,11 +238,11 @@
     "tryTemplate": "Essayez un modèle gratuitement",
     "features": {
       "title": "Tout ce qu'il Faut pour des Documents Inviolables",
-      "subtitle": "Notarisation professionnelle propulsée par Bitcoin et des standards ouverts"
+      "subtitle": "Horodatage documentaire de qualité professionnelle, ancré sur Bitcoin et des standards ouverts"
     }
   },
   "templates": {
-    "pageTitle": "Modèles Notariaux",
+    "pageTitle": "Modèles",
     "subtitle": "Choisissez un modèle pour pré-remplir votre document et l'ancrer sur Bitcoin",
     "searchPlaceholder": "Rechercher des modèles…",
     "downloadPdf": "Télécharger PDF",
@@ -273,7 +273,7 @@
   },
   "forum": {
     "pageTitle": "Forum",
-    "subtitle": "Discutez de notarisation, de preuves Bitcoin et de documents inviolables.",
+    "subtitle": "Discutez d'horodatage, de preuves Bitcoin et de documents inviolables.",
     "newThread": "Démarrer un Nouveau Fil",
     "threadTitle": "Titre du fil",
     "yourName": "Votre nom",
@@ -285,7 +285,7 @@
   },
   "dashboard": {
     "welcome": "Bienvenue sur Satohash",
-    "welcomeSubtitle": "Votre centre de gestion de documents inviolables. Tamponnez, vérifiez et gérez tous vos documents notarisés en un seul endroit.",
+    "welcomeSubtitle": "Votre centre de gestion de documents inviolables. Tamponnez, vérifiez et gérez tous vos documents horodatés en un seul endroit.",
     "dismiss": "Ignorer",
     "recentActivity": "Activité Récente",
     "recentHistory": "Tampons récents",
@@ -370,7 +370,7 @@
   "access": {
     "signIn": "Se Connecter",
     "title": "Bienvenue sur Satohash",
-    "subtitle": "Le standard professionnel pour la notarisation de documents ancrés sur Bitcoin",
+    "subtitle": "Le standard professionnel de la preuve d'existence ancrée sur Bitcoin",
     "getStarted": "Commencer",
     "learnMore": "En Savoir Plus"
   },

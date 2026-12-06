@@ -38,7 +38,7 @@
     "satPerVb": "sat/vB",
     "feeNote": "仅供参考 · 来自 mempool，非 Satohash 收费",
     "zeroKnowledge": "文件留在这台设备上",
-    "compliance": "与 eIDAS 和 ESIGN 对齐",
+    "compliance": "eIDAS 与 ESIGN：形式中立",
     "proofsConfirmed": "已确认 {{count}} 条证明",
     "pendingHour": "新的戳记大约要等一小时。这个数字是我们的节点正在读取的链尖。"
   },
@@ -58,11 +58,11 @@
       },
       "court": {
         "title": "法庭可用证据",
-        "body": "Satohash 证明满足 ESIGN Act（美国）、UETA 和 eIDAS（欧盟）要求。您的时间戳在数学上不可抵赖。"
+        "body": "Satohash 证明是可独立验证的存在时间证据。它们可为依据 ESIGN、UETA 和 eIDAS 的证据使用提供支持；可采性与证明力需结合具体情境判断。"
       },
       "noMiddleman": {
         "title": "无中间人。永远如此。",
-        "body": "与传统公证不同，没有可关闭的公司，没有可攻击的服务器。Bitcoin 本身就是公证人——18,000 个全节点支撑。"
+        "body": "与公证印章不同，您的证明不由单一公司或服务器保管——数千个独立的 Bitcoin 节点验证每一个区块，因此没有人能悄悄修改或删除您的记录。"
       }
     }
   },
@@ -93,7 +93,7 @@
     "cards": {
       "legal": {
         "title": "法律合同",
-        "body": "证明您的合同在争议发生前已存在。法庭上不再有各执一词。"
+        "body": "证明您的合同在争议发生前已存在——一份可独立验证的记录，说明该文件当时已存在。"
       },
       "creative": {
         "title": "创意作品",
@@ -121,7 +121,7 @@
     "titleLine1": "每份文档都有故事。",
     "titleHighlight": "让您的故事无可辩驳。",
     "subtitle": "无需账户。无需信用卡。您的第一份证明免费。一小时内锚定到 Bitcoin。",
-    "ctaStamp": "公证您的第一份文档——免费",
+    "ctaStamp": "为您的第一份文档盖戳——免费",
     "ctaPitch": "阅读项目介绍"
   },
   "legal": {

@@ -458,9 +458,9 @@ My Commission Expires: [EXPIRY_DATE]`
 }
 
 export const domainNotaryTemplate = {
-  name: 'Domain Ownership Notary',
+  name: 'Domain Ownership Proof',
   description: 'Cryptographic proof of domain name ownership and control.',
-  content: `DOMAIN OWNERSHIP NOTARY
+  content: `DOMAIN OWNERSHIP PROOF
     
 This document serves as formal evidence of domain ownership and control as of [DATE].
 

@@ -107,7 +107,7 @@ export default function AuthoredStampPanel({ fileSha256, filename, onBound }) {
           <p className="mt-2 text-sm leading-relaxed" style={{ color: 'var(--text-secondary)' }}>
             This mode binds your Nostr signature into the hash Bitcoin timestamps. The .ots proof
             attests to file fingerprint + signed event, so authorship does not depend on
-            Satohash&rsquo;s database surviving. Not a court-ready or eIDAS claim — an open
+            Satohash&rsquo;s database surviving. Not a court or eIDAS claim — an open
             cryptographic binding you can recompute yourself.
           </p>
           {filename ? (

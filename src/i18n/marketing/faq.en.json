@@ -37,7 +37,7 @@
       "id": "legal",
       "category": "legal",
       "q": "Is the proof legally valid?",
-      "a": "Bitcoin timestamps are cryptographically verifiable and have been accepted as supporting evidence in legal proceedings. The proof aligns with ESIGN and UETA electronic-record concepts and provides supporting cryptographic evidence in eIDAS contexts — it is not a qualified time stamp or a guarantee of admissibility. Consult qualified counsel for your jurisdiction."
+      "a": "Satohash proofs are independently verifiable evidence of existence-at-a-time. They may support evidence-based reliance under ESIGN, UETA, and eIDAS; admissibility and weight are decided in context. A Satohash proof is not a qualified electronic time stamp, and it is not legal advice — consult qualified counsel for your jurisdiction."
     },
     {
       "id": "ots",

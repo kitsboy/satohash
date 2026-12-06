@@ -18,7 +18,7 @@ export default {
     more: 'Mehr'
   },
   stamp: {
-    title: 'Dokument notarisieren',
+    title: 'Dokument stempeln',
     subtitle:
       'Die Datei bleibt. Kalender schreiben den Fingerabdruck in Bitcoin. Unser Knoten prüft den Block.',
     dropzone: 'Datei ablegen oder klicken zum Auswählen',
@@ -88,11 +88,11 @@ export default {
     tryTemplate: 'Vorlage kostenlos ausprobieren',
     features: {
       title: 'Alles für manipulationssichere Dokumente',
-      subtitle: 'Professionelle Notarisierung mit Bitcoin und offenen Standards'
+      subtitle: 'Professionelles Dokument-Zeitstempeln, verankert auf Bitcoin und offenen Standards'
     }
   },
   templates: {
-    pageTitle: 'Notarvorlagen',
+    pageTitle: 'Vorlagen',
     subtitle:
       'Wählen Sie eine Vorlage, um Ihr Dokument vorab auszufüllen und auf Bitcoin zu verankern',
     searchPlaceholder: 'Vorlagen suchen…',
@@ -143,7 +143,7 @@ export default {
   forum: {
     pageTitle: 'Forum',
     subtitle:
-      'Diskutieren Sie Notarisierung, Bitcoin-Nachweise und manipulationssichere Dokumente.',
+      'Diskutieren Sie Zeitstempel, Bitcoin-Nachweise und manipulationssichere Dokumente.',
     newThread: 'Neues Thema starten',
     threadTitle: 'Thementitel',
     yourName: 'Ihr Name',
@@ -158,7 +158,7 @@ export default {
   dashboard: {
     welcome: 'Willkommen bei Satohash',
     welcomeSubtitle:
-      'Ihre Zentrale für manipulationssichere Dokumentenverwaltung. Stempeln, verifizieren und verwalten Sie alle Ihre notarisierten Dokumente an einem Ort.',
+      'Ihre Zentrale für manipulationssichere Dokumentenverwaltung. Stempeln, verifizieren und verwalten Sie alle Ihre zeitgestempelten Dokumente an einem Ort.',
     dismiss: 'Schließen',
     recentActivity: 'Letzte Aktivität',
     quickActions: 'Schnellaktionen',
@@ -216,7 +216,7 @@ export default {
   access: {
     signIn: 'Anmelden',
     title: 'Willkommen bei Satohash',
-    subtitle: 'Der professionelle Standard für auf Bitcoin verankerte Dokumentennotarisierung',
+    subtitle: 'Der professionelle Standard für Bitcoin-verankerte Existenznachweise',
     getStarted: 'Loslegen',
     learnMore: 'Mehr erfahren'
   },

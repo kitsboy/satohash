@@ -48,7 +48,7 @@
     "promissory": "本票",
     "consulting": "咨询协议",
     "ip-assignment": "知识产权转让",
-    "domain-notary": "域名所有权公证",
+    "domain-notary": "域名所有权证明",
     "web-archive": "网页快照存档",
     "nda": "保密协议（NDA）",
     "will": "遗嘱",
@@ -189,7 +189,7 @@
     "zkPrivacyDetail": "文件留在您的设备上。我们只保存指纹，因此从未看到文档。我们不提供选择性涂黑。",
     "legallyBinding": "法律效力",
     "zkPrivacyPoint": "文件留在设备上",
-    "legallyBindingDetail": "在许多司法管辖区，根据 ESIGN 法案（美国）和 eIDAS（欧盟）等法律，加密证据已获得认可。这些框架通常规定，不应仅因其为电子形式而否认电子记录的法律效力。区块链时间戳提供了极高等级的'电子时间戳'和'电子证据'，可用于法庭驳回有关文档伪造或倒填日期的指控。",
+    "legallyBindingDetail": "在许多司法管辖区，加密证据受 ESIGN 法案（美国）、UETA（美国）和 eIDAS（欧盟）等法律规范。这些框架通常规定，不应仅因其为电子形式而否认电子记录的法律效力。Bitcoin 时间戳是可独立验证的存在时间证据；它不是合格电子时间戳，可采性与证明力需结合具体情境判断。请咨询合格法律顾问。",
     "legalDisclaimer": "Satohash 提供证据和工具，而不是法律建议。用户必须咨询当地法律和律师。"
   },
   "legal": {
@@ -238,11 +238,11 @@
     "tryTemplate": "免费试用模板",
     "features": {
       "title": "防篡改文件所需的一切",
-      "subtitle": "由比特币和开放标准驱动的专业级公证"
+      "subtitle": "专业级文档时间戳，锚定于 Bitcoin 与开放标准"
     }
   },
   "templates": {
-    "pageTitle": "公证模板",
+    "pageTitle": "模板",
     "subtitle": "选择模板预填文件并将其锚定到比特币",
     "searchPlaceholder": "搜索模板…",
     "downloadPdf": "下载 PDF",
@@ -273,7 +273,7 @@
   },
   "forum": {
     "pageTitle": "论坛",
-    "subtitle": "讨论公证、比特币证明和防篡改文件。",
+    "subtitle": "讨论时间戳、Bitcoin 证明和防篡改文件。",
     "newThread": "发起新话题",
     "threadTitle": "话题标题",
     "yourName": "您的姓名",
@@ -285,7 +285,7 @@
   },
   "dashboard": {
     "welcome": "欢迎使用 Satohash",
-    "welcomeSubtitle": "您的防篡改文件管理中心。在一个地方盖章、验证和管理所有公证文件。",
+    "welcomeSubtitle": "您的防篡改文件管理中心。在一个地方为文件盖戳、验证并管理所有带时间戳的文件。",
     "dismiss": "关闭",
     "recentActivity": "最近活动",
     "recentHistory": "最近的印章",
@@ -370,7 +370,7 @@
   "access": {
     "signIn": "登录",
     "title": "欢迎使用 Satohash",
-    "subtitle": "比特币锚定文件公证的专业标准",
+    "subtitle": "锚定于 Bitcoin 的存在性证明的专业标准",
     "getStarted": "开始使用",
     "learnMore": "了解更多"
   },

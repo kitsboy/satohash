@@ -4,7 +4,7 @@ OpenTimestamps (OTS) is a free, open-source protocol that anchors a cryptographi
 
 ## The idea in plain words
 
-Imagine a public notary book that anyone on Earth can look at, that nobody can rewrite, and that has been running non-stop since 2009. Bitcoin is that book. OpenTimestamps is the stamp you put on your page of it.
+Imagine a public record book that anyone on Earth can look at, that nobody can rewrite, and that has been running non-stop since 2009. Bitcoin is that book. OpenTimestamps is the stamp you put on your page of it.
 
 Here's the trick: you don't put your actual document into Bitcoin (that would be huge and public). Instead, you put a **fingerprint** of it — a 64-character code called a SHA-256 hash. If even one letter of your document changes, the fingerprint changes completely. So the fingerprint proves the document is exactly what it was on the day it was stamped.
 

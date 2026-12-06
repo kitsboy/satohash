@@ -8,7 +8,7 @@
 
 ## The idea, in one breath
 
-**Satohash proves that a file existed, at a specific moment, permanently — by anchoring its fingerprint to the Bitcoin blockchain, without the file ever leaving your device.** It is a sovereign, open "civic notary": independent, verifiable-by-anyone proof of *what existed, when, and unaltered*. No middleman. No trust required.
+**Satohash proves that a file existed, at a specific moment, permanently — by anchoring its fingerprint to the Bitcoin blockchain, without the file ever leaving your device.** It is a sovereign, open proof of existence: independent, verifiable-by-anyone proof of *what existed, when, and unaltered*. No middleman. No trust required.
 
 > **"We don't need you to trust us. We need you to trust math."**
 

@@ -44,7 +44,7 @@
       "title": "Prenuptial Agreement",
       "category": "family-law",
       "badge": "Legal-Grade",
-      "description": "Define asset ownership, debt liability, and spousal rights before marriage. Legally-structured, notarized, Bitcoin-anchored.",
+      "description": "Define asset ownership, debt liability, and spousal rights before marriage. Legally structured, timestamped, Bitcoin-anchored.",
       "icon": "Heart",
       "usageCount": 1240
     },
@@ -53,7 +53,7 @@
       "title": "Real Estate Title Deed",
       "category": "property",
       "badge": "Popular",
-      "description": "Transfer real property ownership with a complete, notarized title deed including legal description and covenant terms.",
+      "description": "Transfer real property ownership with a complete title deed draft including legal description and covenant terms.",
       "icon": "Home",
       "usageCount": 2150
     },

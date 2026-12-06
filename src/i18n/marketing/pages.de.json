@@ -398,7 +398,7 @@
       },
       "blockTime": {
         "term": "Block Time",
-        "def": "Die durchschnittliche Zeit zwischen Bitcoin-Blöcken (ca. 10 Minuten). Der Zeitstempel des Blocks mit Ihrem Nachweis bestimmt die Notarisierungszeit."
+        "def": "Die durchschnittliche Zeit zwischen Bitcoin-Blöcken (ca. 10 Minuten). Der Zeitstempel des Blocks mit Ihrem Nachweis bestimmt, wann er verankert ist."
       },
       "mempool": {
         "term": "Mempool",
@@ -991,7 +991,7 @@
   "contributePage": {
     "hero": {
       "title": "Zu Satohash beitragen",
-      "subtitle": "Open-Source-Bitcoin-Notarisierung — von der Community gebaut, für souveräne Wahrheit."
+      "subtitle": "Open-Source-Bitcoin-Zeitstempeln — von der Community gebaut, für souveräne Wahrheit."
     },
     "waysTitle": "Beitragsmöglichkeiten",
     "ways": {
@@ -1090,7 +1090,7 @@
       "browseLibrary": "Vollständige Vorlagenbibliothek durchsuchen",
       "batchDemo": "Batch-Proof-Demo ausprobieren",
       "disclaimerTitle": "Protokoll-Hinweis",
-      "disclaimer": "Satohash ist ein kryptografischer Notarservice. Wir liefern starkes kryptografisches Existenz-Beweismaterial über die Bitcoin-Blockchain. Wir sind keine Kanzlei und geben keine Rechtsberatung. Alle erzeugten Nachweise sind weltweit über OpenTimestamps verifizierbar.",
+      "disclaimer": "Satohash ist ein kryptografischer Existenznachweis-Dienst. Wir liefern starkes kryptografisches Existenz-Beweismaterial über die Bitcoin-Blockchain. Wir sind keine Kanzlei und geben keine Rechtsberatung. Alle erzeugten Nachweise sind weltweit über OpenTimestamps verifizierbar.",
       "aboutTemplate": "Über diese Vorlage",
       "tooltip": "Diese Vorlage ist für {{title}} optimiert. Sie enthält eigene Metadatenfelder und kryptografische Verankerung für {{category}}-Artefakte.",
       "categories": {
@@ -1203,7 +1203,7 @@
           "description": "Eine eidesstattliche Tatsachenerklärung, verankert an der Blockhöhe, für rechtliche Tragfähigkeit.",
           "jurisdiction": "Universal / Justiz",
           "difficulty": "Fortgeschritten",
-          "tag": "Notar-Alt"
+          "tag": "Zeitstempel-Alt"
         },
         "commercial-lease": {
           "title": "Gewerbemietvertrag",
@@ -1234,7 +1234,7 @@
           "tag": "Neu"
         },
         "domain-notary": {
-          "title": "Domain-Eigentumsnotar",
+          "title": "Domain-Eigentumsnachweis",
           "description": "Verankerter Nachweis über Domainkontrolle und Eigentumshistorie.",
           "jurisdiction": "ICANN / global",
           "difficulty": "Batch-Unterstützung",
@@ -1587,7 +1587,7 @@
       },
       "commonLaw": {
         "jurisdiction": "UK / Commonwealth",
-        "standard": "Hash-basierte Evidenz zulässig"
+        "standard": "Hash-basierte Evidenz; Zulässigkeit im Kontext entschieden"
       }
     },
     "privacyLabel": "Privatsphäre durch Architektur",
@@ -1624,7 +1624,7 @@
     "bitcoinIntro": "Jeder zentrale Server kann gehackt, abgeschaltet oder zum Löschen von Datensätzen gedrängt werden. Bitcoin nicht.",
     "facts": {
       "uptime": "Bitcoin läuft ohne Ausfall seit dem 3. Januar 2009",
-      "nodes": "~18.000 Full Nodes weltweit validieren jede Transaktion",
+      "nodes": "Tausende unabhängige Bitcoin-Knoten validieren jeden Block",
       "rewrite": "Einen Bitcoin-Block umzuschreiben würde 51 % der globalen Mining-Leistung erfordern — ökonomisch unmöglich",
       "consensus": "Jeder Block wird durch globalen Konsens zeitgestempelt — nicht durch einen einzelnen Server",
       "ots": "OpenTimestamps (opentimestamps.org) ist ein offenes Protokoll — kein Satohash-Produkt"
@@ -1639,7 +1639,7 @@
     "is": {
       "timestamping": "Kryptografischer Zeitstempeldienst",
       "evidence": "Werkzeug zur Evidenzerzeugung",
-      "privacy": "Datenschutzschonende Dokumenten-Notarisierung",
+      "privacy": "Datenschutzschonendes Dokument-Zeitstempeln",
       "anchoring": "Verankerung in der Bitcoin-Blockchain"
     },
     "isNot": {
@@ -1649,7 +1649,7 @@
       "liable": "Haftbar für die Verwendung von Proofs"
     },
     "contactProofTitle": "Fragen zu einer Proof?",
-    "contactProofBody": "Wenden Sie sich an unser Rechtsteam bei Fragen zu Proof-Gültigkeit, Gerichtsunterlagen oder Compliance-Dokumentation.",
+    "contactProofBody": "Wenden Sie sich an unser Team bei Fragen zu Proof-Gültigkeit, Beweisumgang oder Compliance-Dokumentation.",
     "contactDeleteTitle": "Anträge auf Datenlöschung",
     "contactDeleteBody": "Zur Löschung Ihrer Metadaten (Hashes und Dateinamen) kontaktieren Sie unser Datenschutzteam. Hinweis: In Bitcoin verankerte Daten sind ihrer Natur nach dauerhaft.",
     "terms": "Nutzungsbedingungen",
@@ -2563,7 +2563,7 @@
         "label": "01 — Was wir tun",
         "title": "Was wir tun",
         "p1": "Satohash liefert unabhängigen, kryptografischen Existenznachweis für jede digitale Datei—Verträge, Fotografien, Quellcode, KI-Modellausgaben, Web-Captures oder Audit-Pakete. Wir speichern oder prüfen den zugrunde liegenden Inhalt nicht. Stattdessen ermöglichen wir Organisationen und Einzelpersonen, einen mathematischen Fingerabdruck dieses Inhalts über das offene OpenTimestamps-Protokoll an die Bitcoin-Blockchain zu binden und so einen portablen Nachweis zu erzeugen, den Dritte prüfen können, ohne Satohash als Hüter der Wahrheit zu vertrauen.",
-        "p2": "Praktisch: Wenn ein Dokument, ein Lieferpaket oder ein digitales Artefakt später der Prüfung standhalten muss—durch Gegenparteien, Regulatoren, Gerichte oder interne Revision—liefert Satohash eine dauerhafte Aufzeichnung, gestützt auf starkes kryptografisches Beweismaterial, dass das Artefakt in einer bestimmten Form zu einer bestimmten Zeit existierte. Der Dienst ist für den Alltag am Rand der Arbeit gedacht (rechtlich, kreativ, investigativ und operativ), nicht als einmalige Spielerei."
+        "p2": "Praktisch: Wenn ein Dokument, ein Lieferpaket oder ein digitales Artefakt später der Prüfung standhalten muss—durch Gegenparteien, Regulatoren, Prüfer oder interne Revision—liefert Satohash eine dauerhafte Aufzeichnung, gestützt auf starkes kryptografisches Beweismaterial, dass das Artefakt in einer bestimmten Form zu einer bestimmten Zeit existierte. Der Dienst ist für den Alltag am Rand der Arbeit gedacht (rechtlich, kreativ, investigativ und operativ), nicht als einmalige Spielerei."
       },
       "how": {
         "label": "02 — So funktioniert es",
@@ -2610,7 +2610,7 @@
     "chartsLede": "Illustrativer Nachfragemix und Zeit-bis-Nachweis gegenüber klassischen Wegen (illustrative Produktgeschichte — keine Live-Abrechnungskennzahlen).",
     "useCases": {
       "creators": "Creator & IP",
-      "legal": "Recht / Gerichte",
+      "legal": "Recht & Streitfälle",
       "journalism": "Journalismus",
       "enterprise": "Enterprise-Audit",
       "ai": "KI-Provenienz"
@@ -2883,9 +2883,9 @@
     }
   },
   "notaryEditorPage": {
-    "listKicker": "Souveräner Notar",
-    "listTitle": "Notarvorlagen",
-    "listTooltipTitle": "Notarvorlage",
+    "listKicker": "Existenznachweis",
+    "listTitle": "Dokumentvorlagen",
+    "listTooltipTitle": "Dokumentvorlage",
     "listTooltip": "Eine vorgefertigte Dokumentstruktur. Felder ausfüllen, dann einen SHA-256-Fingerabdruck stempeln. Dies ist ein Vorlagenentwurf, kein Notariatsakt.",
     "listSubtitle": "Vorlage ausfüllen, dann einen SHA-256-Fingerabdruck auf Bitcoin stempeln. Ein Stempel beweist, wann diese Bytes existierten — nicht wer unterschrieben hat, und nicht, dass dies ein Rechtsakt ist.",
     "searchPlaceholder": "Vorlagen suchen…",
@@ -2895,14 +2895,14 @@
     "openTemplate": "Vorlage öffnen",
     "multiPartyTitle": "Mehrere Parteien",
     "multiPartyTooltip": "Verträge, die Unterschriften von zwei oder mehr Parteien verlangen. Das Stempeln beweist nur, dass der Fingerabdruck zu einem Zeitpunkt existierte — nicht Identität oder Einwilligung.",
-    "documentTitle": "{{title}} — Satohash-Notarvorlagen",
-    "listDocumentTitle": "Notarvorlagen — Satohash",
+    "documentTitle": "{{title}} — Satohash-Vorlagen",
+    "listDocumentTitle": "Vorlagen — Satohash",
     "previewTitle": "Dokumentvorschau",
     "emailPackage": "Per E-Mail senden",
     "downloadPdf": "PDF herunterladen",
     "notFilled": "— nicht ausgefüllt —",
     "generatedVia": "Erzeugt mit",
-    "protocolName": "Satohash — Sovereign Notary Protocol",
+    "protocolName": "Satohash — Proof of Existence Protocol",
     "readOnlyPreview": "NUR-LESE-VORSCHAU",
     "demoKicker": "Demo-Vorschau",
     "demoBody": "Nur Beispieldaten — keine Rechtsberatung. Ein Stempel beweist, wann ein SHA-256-Fingerabdruck existierte, nicht wer dieses Formular ausgefüllt hat oder dass es ein Notariatsakt ist.",
@@ -3140,13 +3140,13 @@
     "preparing": "Archiv wird vorbereitet...",
     "downloaded": "{{count}} Entwurf/Entwürfe heruntergeladen",
     "downloadFail": "Archiv konnte nicht erzeugt werden. Bitte erneut versuchen.",
-    "pdfSubtitle": "Satohash — Sovereign Notary Protocol",
+    "pdfSubtitle": "Satohash — Proof of Existence Protocol",
     "pdfName": "Vertragsname",
     "pdfStatus": "Status",
     "pdfCreated": "Erstellt",
     "pdfUpdated": "Zuletzt aktualisiert",
     "pdfContent": "Inhalt",
-    "pdfFooter": "Erzeugt über Satohash — Sovereign Notary Protocol",
+    "pdfFooter": "Erzeugt über Satohash — Proof of Existence Protocol",
     "statTotal": "Lokale Entwürfe",
     "statSecured": "Gestempelt",
     "statIntegrity": "Gestempelter Anteil",
@@ -3346,8 +3346,8 @@
       "subtitle": "Playground. Bitcoin OpenTimestamps ist live; weitere Ketten sind Stubs."
     },
     "aiHub": {
-      "title": "KI-Notar",
-      "subtitle": "Playground. Zusammenfassen, vergleichen, suchen und scannen — kein live Notarprodukt. Schlüssel bleiben auf dem API-Host.",
+      "title": "KI-Beweiswerkzeuge",
+      "subtitle": "Playground. Zusammenfassen, vergleichen, suchen und scannen — kein Live-Produkt. Schlüssel bleiben auf dem API-Host.",
       "stampIdPlaceholder": "Optionale Stempel-ID zum Anhängen der Zusammenfassung",
       "pasteTextPlaceholder": "Text zum Zusammenfassen einfügen (oder leer lassen, wenn stampId Metadaten hat)…"
     },
@@ -3380,7 +3380,7 @@
     "resume": "Machen Sie beim Onboarding dort weiter, wo Sie aufgehört haben.",
     "continueSetup": "Einrichtung fortsetzen",
     "securedBy": "Gesichert durch das Bitcoin-Netzwerk • Block #{{height}}",
-    "heroTitle": "Der digitale Notar",
+    "heroTitle": "Bitcoin-verankerter Nachweis",
     "heroHighlight": "für eine verifizierte Welt.",
     "heroSubtitle": "Satohash liefert starkes kryptografisches Existenz-Beweismaterial für Ihre wichtigsten Dokumente. Lokale Privatsphäre, global prüfbar.",
     "startCta": "Neue Vereinbarung starten",

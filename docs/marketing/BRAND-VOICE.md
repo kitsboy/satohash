@@ -52,7 +52,7 @@ That is the entire product, the entire brand, and the entire pitch. Everything e
 
 ## 3. Visual language — Glacier Jewel / Institutional Noir
 
-Satohash is a **Bitcoin-native sovereign notary** — the UI and every marketing asset must feel like a premium financial terminal: severe, elegant, trustworthy. Never a crypto casino, never an admin template.
+Satohash is a **Bitcoin-native proof-of-existence tool** — the UI and every marketing asset must feel like a premium financial terminal: severe, elegant, trustworthy. Never a crypto casino, never an admin template.
 
 ### Tokens (canonical — `docs/DESIGN-TOKENS.md`, source `src/index.css`)
 

@@ -48,7 +48,7 @@
     "promissory": "Hati ya Ahadi ya Malipo",
     "consulting": "Makubaliano ya Ushauri",
     "ip-assignment": "Uhamisho wa Haki Miliki",
-    "domain-notary": "Notari wa Umiliki wa Kikoa",
+    "domain-notary": "Uthibitisho wa Umiliki wa Kikoa",
     "web-archive": "Hifadhi ya Snap & Stamp",
     "nda": "Makubaliano ya Usiri (NDA)",
     "will": "Wasia",
@@ -189,7 +189,7 @@
     "zkPrivacyDetail": "Faili linabaki kwenye kifaa chako. Tunahifadhi alama pekee, kwa hiyo hatuoni hati. Hatutoi ufichaji wa sehemu.",
     "legallyBinding": "Utekelezaji wa Kisheria",
     "zkPrivacyPoint": "Faili linabaki kwenye kifaa",
-    "legallyBindingDetail": "Katika mamlaka nyingi, ushahidi wa kriptografia unatambuliwa chini ya sheria kama ESIGN Act (Marekani), UETA (Marekani), na eIDAS (Ulaya). Mifumo hii kwa ujumla inasema kuwa rekodi ya kielektroniki haipaswi kukataliwa athari za kisheria kwa sababu tu iko katika umbo la kielektroniki. Muhuri wa muda wa blockchain hutoa kiwango cha juu sana cha «Mihuri ya Muda ya Kielektroniki» na «Ushahidi wa Kielektroniki» ambayo inaweza kutumika mahakamani kupinga madai ya uigaji au kuweka tarehe za nyuma za hati.",
+    "legallyBindingDetail": "Katika mamlaka nyingi, ushahidi wa kriptografia unatawaliwa na sheria kama ESIGN Act (Marekani), UETA (Marekani), na eIDAS (Ulaya). Mifumo hii kwa ujumla inasema kuwa rekodi ya kielektroniki haipaswi kukataliwa athari za kisheria kwa sababu tu iko katika umbo la kielektroniki. Muhuri wa muda wa Bitcoin ni ushahidi wa kuwepo kwa wakati fulani unaoweza kuthibitishwa kwa uhuru; si muhuri wa muda wa kielektroniki uliohitimu, na upokeaji pamoja na uzito huamuliwa kwa muktadha. Wasiliana na mtaalamu aliyehitimu.",
     "legalDisclaimer": "Satohash hutoa ushahidi na zana, si ushauri wa kisheria. Watumiaji lazima wawasiliane na sheria za eneo lao na mshauri wa kisheria."
   },
   "legal": {
@@ -238,11 +238,11 @@
     "tryTemplate": "Jaribu kiolezo bila malipo",
     "features": {
       "title": "Kila Kitu Unachohitaji kwa Hati Zisizoweza Kubadilishwa",
-      "subtitle": "Uthibitishaji wa kitaalamu unaotumia Bitcoin na viwango wazi"
+      "subtitle": "Uwekaji muhuri wa muda wa hati wa kiwango cha kitaalamu, uliofungwa kwenye Bitcoin na viwango wazi"
     }
   },
   "templates": {
-    "pageTitle": "Violezo vya Uthibitishaji",
+    "pageTitle": "Violezo",
     "subtitle": "Chagua kiolezo kujaza hati yako mapema na kuifunga kwenye Bitcoin",
     "searchPlaceholder": "Tafuta violezo…",
     "downloadPdf": "Pakua PDF",
@@ -273,7 +273,7 @@
   },
   "forum": {
     "pageTitle": "Jukwaa",
-    "subtitle": "Jadili uthibitishaji, uthibitisho wa Bitcoin, na hati zisizoweza kubadilishwa.",
+    "subtitle": "Jadili mihuri ya muda, uthibitisho wa Bitcoin, na hati zisizoweza kubadilishwa.",
     "newThread": "Anza Mjadala Mpya",
     "threadTitle": "Kichwa cha mjadala",
     "yourName": "Jina lako",
@@ -285,7 +285,7 @@
   },
   "dashboard": {
     "welcome": "Karibu Satohash",
-    "welcomeSubtitle": "Kituo chako cha usimamizi wa hati zisizoweza kubadilishwa. Weka muhuri, thibitisha, na simamia hati zako zote zilizothibitishwa mahali pamoja.",
+    "welcomeSubtitle": "Kituo chako cha usimamizi wa hati zisizoweza kubadilishwa. Weka muhuri, thibitisha, na simamia hati zako zote zenye muhuri wa muda mahali pamoja.",
     "dismiss": "Ondoa",
     "recentActivity": "Shughuli za Hivi Karibuni",
     "recentHistory": "Mihuri ya hivi karibuni",
@@ -370,7 +370,7 @@
   "access": {
     "signIn": "Ingia",
     "title": "Karibu Satohash",
-    "subtitle": "Kiwango cha kitaalamu kwa uthibitishaji wa hati zilizofungwa kwenye Bitcoin",
+    "subtitle": "Kiwango cha kitaalamu cha uthibitisho wa kuwepo uliofungwa kwenye Bitcoin",
     "getStarted": "Anza",
     "learnMore": "Jifunze Zaidi"
   },

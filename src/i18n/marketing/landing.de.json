@@ -38,7 +38,7 @@
     "satPerVb": "sat/vB",
     "feeNote": "Richtwert · Mempool, keine Satohash-Gebühr",
     "zeroKnowledge": "Die Datei bleibt auf diesem Gerät",
-    "compliance": "eIDAS- und ESIGN-ausgerichtet",
+    "compliance": "eIDAS- und ESIGN-formneutral",
     "proofsConfirmed": "{{count}} Nachweise bestätigt",
     "pendingHour": "Ein neuer Stempel wartet etwa eine Stunde. Diese Zahl ist die Spitze, die unser Knoten liest."
   },
@@ -62,7 +62,7 @@
       },
       "noMiddleman": {
         "title": "Kein Mittelsmann. Niemals.",
-        "body": "Anders als bei traditionellen Notaren gibt es kein Unternehmen zum Schließen, keinen Server zum Hacken. Bitcoin selbst ist der Notar — 18.000 Full Nodes stark."
+        "body": "Anders als ein Notarstempel wird Ihr Nachweis nicht von einem einzelnen Unternehmen oder Server verwahrt — Tausende unabhängige Bitcoin-Knoten validieren jeden Block, sodass niemand Ihren Nachweis still ändern oder löschen kann."
       }
     }
   },
@@ -93,7 +93,7 @@
     "cards": {
       "legal": {
         "title": "Rechtsverträge",
-        "body": "Beweisen Sie, dass Ihr Vertrag vor einem Streit existierte. Kein Hin und Her vor Gericht."
+        "body": "Beweisen Sie, dass Ihr Vertrag vor einem Streit existierte — ein unabhängig überprüfbarer Nachweis, wann das Dokument vorlag."
       },
       "creative": {
         "title": "Kreative Werke",
@@ -121,7 +121,7 @@
     "titleLine1": "Jedes Dokument hat eine Geschichte.",
     "titleHighlight": "Machen Sie sie kryptografisch belegbar.",
     "subtitle": "Kein Konto erforderlich. Keine Kreditkarte. Ihr erster Nachweis ist kostenlos. In Bitcoin verankert in unter einer Stunde.",
-    "ctaStamp": "Erstes Dokument notarisieren — Kostenlos",
+    "ctaStamp": "Erstes Dokument stempeln — Kostenlos",
     "ctaPitch": "Pitch lesen"
   },
   "legal": {

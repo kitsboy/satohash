@@ -235,7 +235,7 @@ export default function usePageMeta({ page, title, description, image, url }) {
         url: 'https://satohash.io',
         name: 'Satohash',
         description:
-          'Free Bitcoin document notarization via OpenTimestamps. Prove any file existed, verifiably, on Bitcoin.',
+          'Free Bitcoin timestamping via OpenTimestamps. Prove any file existed, verifiably, on Bitcoin.',
         potentialAction: {
           '@type': 'SearchAction',
           target: 'https://satohash.io/?q={search_term_string}',

@@ -38,7 +38,7 @@
     "satPerVb": "sat/vB",
     "feeNote": "Makadirio · mempool, si ada ya Satohash",
     "zeroKnowledge": "Faili inabaki kwenye kifaa hiki",
-    "compliance": "Inalingana na eIDAS na ESIGN",
+    "compliance": "Haupendeleo wa umbo chini ya eIDAS na ESIGN",
     "proofsConfirmed": "Uthibitisho {{count}} umethibitishwa",
     "pendingHour": "Muhuri mpya husubiri karibu saa moja. Nambari hii ni ncha ambayo nodi yetu inasoma."
   },
@@ -58,11 +58,11 @@
       },
       "court": {
         "title": "Ushahidi unaokubalika mahakamani",
-        "body": "Uthibitisho wa Satohash unakidhi mahitaji ya ESIGN Act (Marekani), UETA, na eIDAS (Ulaya). Muhuri wako wa muda haukubaliki kukanushwa kwa hesabu."
+        "body": "Uthibitisho wa Satohash ni ushahidi wa kuwepo kwa wakati fulani unaoweza kuthibitishwa kwa uhuru. Unaweza kuunga mkono utegemezi wa kiushahidi chini ya ESIGN, UETA na eIDAS; upokeaji na uzito huamuliwa kwa muktadha."
       },
       "noMiddleman": {
         "title": "Hakuna mpatanishi. Kamwe.",
-        "body": "Tofauti na notari wa jadi, hakuna kampuni ya kufungwa, hakuna seva ya kudukuliwa. Bitcoin yenyewe ndiyo notari — na nodi kamili 18,000."
+        "body": "Tofauti na muhuri wa notari, uthibitisho wako hauhifadhiwi na kampuni au seva moja — maelfu ya nodi huru za Bitcoin huthibitisha kila bloku, hivyo hakuna anayeweza kubadilisha au kufuta rekodi yako kwa siri."
       }
     }
   },
@@ -93,7 +93,7 @@
     "cards": {
       "legal": {
         "title": "Mikataba ya kisheria",
-        "body": "Thibitisha mkataba wako ulikuwepo kabla ya mzozo. Hakuna maneno yanayopingana mahakamani."
+        "body": "Thibitisha mkataba wako ulikuwepo kabla ya mzozo — rekodi inayoweza kuthibitishwa kwa uhuru ya wakati hati ilikuwepo."
       },
       "creative": {
         "title": "Kazi za ubunifu",
@@ -121,7 +121,7 @@
     "titleLine1": "Kila hati ina hadithi.",
     "titleHighlight": "Fanya yako isikubaliki kukanushwa.",
     "subtitle": "Hakuna akaunti inayohitajika. Hakuna kadi ya mkopo. Uthibitisho wako wa kwanza ni bure. Imeunganishwa kwenye Bitcoin ndani ya saa moja.",
-    "ctaStamp": "Notari hati yako ya kwanza — Bure",
+    "ctaStamp": "Weka muhuri kwenye hati yako ya kwanza — Bure",
     "ctaPitch": "Soma pitch"
   },
   "legal": {

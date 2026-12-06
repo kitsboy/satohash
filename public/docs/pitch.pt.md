@@ -19,7 +19,7 @@ It does this **instantly, for free, with zero account setup, and with absolute p
 
 ## 💎 What Makes Satohash Unique?
 
-Satohash is not just another blockchain notary; it is the flagship sovereign notary workbench built on a multi-planar cryptographic stack:
+Satohash is not just another timestamping tool; it is a Bitcoin-anchored proof-of-existence workbench built on a multi-planar cryptographic stack:
 
 ```
   PLANE 4: ATLAS (Chain Intelligence & Block Analytics)
@@ -38,7 +38,7 @@ Your privacy is non-negotiable. Documents never leave your machine. Satohash com
 Satohash utilizes the **OpenTimestamps (OTS)** protocol. By bundling hashes and committing them through tree aggregation to Bitcoin blocks, Satohash bypasses standard Bitcoin transaction costs. This makes time-stamps permanently free for everyday users.
 
 ### 3. Portable Proofs (No Vendor Lock-In)
-When you notarize a document, Satohash yields a self-contained `.ots` proof file. This file contains the complete Merkle path leading from your document's hash to a confirmed Bitcoin block. Anyone can verify this proof offline, forever, using standard open-source command-line tools. If Satohash goes offline tomorrow, your proofs remain 100% valid and globally verifiable.
+When you stamp a document, Satohash yields a self-contained `.ots` proof file. This file contains the complete Merkle path leading from your document's hash to a confirmed Bitcoin block. Anyone can verify this proof offline, forever, using standard open-source command-line tools. If Satohash goes offline tomorrow, your proofs remain 100% valid and globally verifiable.
 
 ### 4. Cryptographic Identity Integration (Nostr NIP-05 & NIP-07)
 Instead of relying on fragile email addresses, Satohash uses the **Nostr protocol** for secure, decentralized identity. Signers authenticate via browser extensions (like Alby or Damus) using public key cryptography. Proofs are linked to verifiable Nostr profiles (`npub` / NIP-05), adding strong cryptographic evidence of *who* created or signed the document.
@@ -61,7 +61,7 @@ Satohash is incubated and powered by **Give A Bit**—a Bitcoin-native developme
                                  ▼
   ┌─────────────────────────────────────────────────────────────┐
   │                         SATOHASH                            │
-  │          (Bitcoin-Native Sovereign Notarization)            │
+  │          (Bitcoin-Native Proof of Existence)            │
   └─────────────────────────────────────────────────────────────┘
 ```
 
@@ -86,7 +86,7 @@ In the spirit of Bitcoin, **F.O.S.S.** is the only way to build true trust infra
 *   **Legal Tech & Notaries**: Mathematically prove contract drafts existed before disputable dates — supporting evidence aligned with ESIGN and eIDAS electronic-record concepts (not a substitute for a qualified time stamp or notarial act).
 *   **Freelance IP Protection**: Hash design briefs, illustrations, or copy before delivering to clients to secure proof of creation.
 *   **AI Output Attestation**: Capture and timestamp large language model outputs immediately upon generation to prove provenance and combat future copyright claims.
-*   **Git Codebase Notarization**: Secure your codebase release states with one-click git tag timestamping, generating permanent build audit trails.
+*   **Git Codebase Timestamping**: Secure your codebase release states with one-click git tag timestamping, generating permanent build audit trails.
 
 
 

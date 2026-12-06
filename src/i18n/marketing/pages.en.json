@@ -399,7 +399,7 @@
       },
       "blockTime": {
         "term": "Block Time",
-        "def": "The average time between Bitcoin blocks (approximately 10 minutes). The timestamp of the block containing your proof determines the notarization time."
+        "def": "The average time between Bitcoin blocks (approximately 10 minutes). The block timestamp containing your proof determines when it is anchored."
       },
       "mempool": {
         "term": "Mempool",
@@ -992,7 +992,7 @@
   "contributePage": {
     "hero": {
       "title": "Contribute to Satohash",
-      "subtitle": "Open-source Bitcoin notarization — built by the community, for sovereign truth."
+      "subtitle": "Open-source Bitcoin timestamping — built by the community, for sovereign truth."
     },
     "waysTitle": "Ways to Contribute",
     "ways": {
@@ -1091,7 +1091,7 @@
       "browseLibrary": "Browse full template library",
       "batchDemo": "Try batch proof demo",
       "disclaimerTitle": "Protocol Disclaimer",
-      "disclaimer": "Satohash is a cryptographic notary service. We provide strong cryptographic evidence of existence via the Bitcoin blockchain. We are not a law firm and do not provide legal advice. All proofs generated are verifiable globally via OpenTimestamps.",
+      "disclaimer": "Satohash is a cryptographic proof-of-existence service. We provide strong cryptographic evidence of existence via the Bitcoin blockchain. We are not a law firm and do not provide legal advice. All proofs generated are verifiable globally via OpenTimestamps.",
       "aboutTemplate": "About this template",
       "tooltip": "This template is optimized for {{title}}. It includes custom metadata fields and cryptographic anchoring specific to {{category}} artifacts.",
       "categories": {
@@ -1204,7 +1204,7 @@
           "description": "A sworn statement of fact anchored to the block height for legal standing.",
           "jurisdiction": "Universal / Judiciary",
           "difficulty": "Advanced",
-          "tag": "Notary Alt"
+          "tag": "Timestamp Alt"
         },
         "commercial-lease": {
           "title": "Commercial Lease",
@@ -1235,7 +1235,7 @@
           "tag": "New"
         },
         "domain-notary": {
-          "title": "Domain Ownership Notary",
+          "title": "Domain Ownership Proof",
           "description": "Anchored proof of domain name control and ownership history.",
           "jurisdiction": "ICANN / Global",
           "difficulty": "Batch Support",
@@ -1717,7 +1717,7 @@
       },
       "commonLaw": {
         "jurisdiction": "UK / Commonwealth",
-        "standard": "Hash-based evidence admissible"
+        "standard": "Hash-based evidence; admissibility decided in context"
       }
     },
     "privacyLabel": "Privacy by Architecture",
@@ -1754,7 +1754,7 @@
     "bitcoinIntro": "Any central server can be hacked, shut down, or pressured to delete records. Bitcoin cannot be.",
     "facts": {
       "uptime": "Bitcoin has operated without downtime since January 3, 2009",
-      "nodes": "~18,000 full nodes globally validate every transaction",
+      "nodes": "Thousands of independent Bitcoin nodes validate every block",
       "rewrite": "Rewriting a Bitcoin block would require 51% of global mining power — economically impossible",
       "consensus": "Each block is timestamped by global consensus — not by any single server",
       "ots": "OpenTimestamps (opentimestamps.org) is an open protocol — not a Satohash product"
@@ -1769,7 +1769,7 @@
     "is": {
       "timestamping": "Cryptographic timestamping service",
       "evidence": "Evidence-generation tool",
-      "privacy": "Privacy-preserving document notarization",
+      "privacy": "Privacy-preserving document timestamping",
       "anchoring": "Bitcoin blockchain anchoring"
     },
     "isNot": {
@@ -1779,7 +1779,7 @@
       "liable": "Liable for how proofs are used"
     },
     "contactProofTitle": "Questions About a Proof?",
-    "contactProofBody": "Reach our legal team for any questions about proof validity, court submissions, or compliance documentation.",
+    "contactProofBody": "Reach our team with questions about proof validity, evidence handling, or compliance documentation.",
     "contactDeleteTitle": "Data Deletion Requests",
     "contactDeleteBody": "To request deletion of your metadata (hashes and filenames), contact our privacy team. Note: Bitcoin-anchored data is permanent by nature.",
     "terms": "Terms of Service",
@@ -2564,7 +2564,7 @@
         "label": "01 — What we do",
         "title": "What we do",
         "p1": "Satohash provides independent, cryptographic proof of existence for any digital file—contracts, photographs, source code, AI model outputs, web captures, or audit packages. We do not store or review the underlying content. Instead, we enable organizations and individuals to bind a mathematical fingerprint of that content to the Bitcoin blockchain via the open OpenTimestamps protocol, producing a portable proof that third parties can verify without trusting Satohash as a custodian of truth.",
-        "p2": "In practical terms: when a document, delivery package, or digital artifact must later withstand scrutiny—from counterparties, regulators, courts, or internal audit—Satohash supplies a durable record backed by strong cryptographic evidence that the artifact existed in a specific form at a specific time. The service is designed for everyday use at the edge of work (legal, creative, investigative, and operational), not as a one-off novelty."
+        "p2": "In practical terms: when a document, delivery package, or digital artifact must later withstand scrutiny—from counterparties, regulators, auditors, or internal review—Satohash supplies a durable record backed by strong cryptographic evidence that the artifact existed in a specific form at a specific time. The service is designed for everyday use at the edge of work (legal, creative, investigative, and operational), not as a one-off novelty."
       },
       "how": {
         "label": "02 — How it works",
@@ -2611,7 +2611,7 @@
     "chartsLede": "Illustrative demand mix and time-to-proof vs traditional paths (illustrative product story — not live billing metrics).",
     "useCases": {
       "creators": "Creators & IP",
-      "legal": "Legal / Courts",
+      "legal": "Legal & disputes",
       "journalism": "Journalism",
       "enterprise": "Enterprise audit",
       "ai": "AI provenance"
@@ -2884,9 +2884,9 @@
     }
   },
   "notaryEditorPage": {
-    "listKicker": "Sovereign Notary",
-    "listTitle": "Notary Templates",
-    "listTooltipTitle": "Notary Template",
+    "listKicker": "Proof of Existence",
+    "listTitle": "Document Templates",
+    "listTooltipTitle": "Document Template",
     "listTooltip": "A pre-built document structure. Fill in the fields, then stamp a SHA-256 fingerprint. This is a template draft, not a notary act.",
     "listSubtitle": "Fill a template, then stamp a SHA-256 fingerprint on Bitcoin. A stamp proves when those bytes existed — not who signed, and not that this is a legal act.",
     "searchPlaceholder": "Search templates…",
@@ -2896,14 +2896,14 @@
     "openTemplate": "Open Template",
     "multiPartyTitle": "Multi-Party",
     "multiPartyTooltip": "Contracts that ask for signatures from two or more parties. Stamping still only proves the fingerprint existed at a time — not identity or consent.",
-    "documentTitle": "{{title}} — Satohash Notary Templates",
-    "listDocumentTitle": "Notary Templates — Satohash",
+    "documentTitle": "{{title}} — Satohash Templates",
+    "listDocumentTitle": "Templates — Satohash",
     "previewTitle": "Document Preview",
     "emailPackage": "Email Package",
     "downloadPdf": "Download PDF",
     "notFilled": "— not filled —",
     "generatedVia": "Generated via",
-    "protocolName": "Satohash — Sovereign Notary Protocol",
+    "protocolName": "Satohash — Proof of Existence Protocol",
     "readOnlyPreview": "READ-ONLY PREVIEW",
     "demoKicker": "Demo Preview",
     "demoBody": "Sample data only — not legal advice. A stamp proves when a SHA-256 fingerprint existed, not who filled this form or that it is a notary act.",
@@ -3141,13 +3141,13 @@
     "preparing": "Preparing your archive...",
     "downloaded": "Downloaded {{count}} draft(s)",
     "downloadFail": "Failed to generate archive. Please try again.",
-    "pdfSubtitle": "Satohash — Sovereign Notary Protocol",
+    "pdfSubtitle": "Satohash — Proof of Existence Protocol",
     "pdfName": "Contract Name",
     "pdfStatus": "Status",
     "pdfCreated": "Created",
     "pdfUpdated": "Last Updated",
     "pdfContent": "Content",
-    "pdfFooter": "Generated via Satohash — Sovereign Notary Protocol",
+    "pdfFooter": "Generated via Satohash — Proof of Existence Protocol",
     "statTotal": "Local drafts",
     "statSecured": "Stamped",
     "statIntegrity": "Stamped share",
@@ -3347,8 +3347,8 @@
       "subtitle": "Playground. Bitcoin OpenTimestamps is live; extra chains are stubs."
     },
     "aiHub": {
-      "title": "AI Notary",
-      "subtitle": "Playground. Summarize, compare, search, and scan — not a live notary product. Keys stay on the API host.",
+      "title": "AI Proof Tools",
+      "subtitle": "Playground. Summarize, compare, search, and scan — not a live product. Keys stay on the API host.",
       "stampIdPlaceholder": "Optional stamp id to attach summary",
       "pasteTextPlaceholder": "Paste text to summarize (or leave blank if stampId has metadata)…"
     },
@@ -3381,7 +3381,7 @@
     "resume": "Pick up where you left off in onboarding.",
     "continueSetup": "Continue setup",
     "securedBy": "Secured by Bitcoin Network • Block #{{height}}",
-    "heroTitle": "The Digital Notary",
+    "heroTitle": "Bitcoin-Anchored Proof",
     "heroHighlight": "for a Verified World.",
     "heroSubtitle": "Satohash provides strong cryptographic evidence of existence for your most critical documents. Local privacy, globally verifiable.",
     "startCta": "Start New Agreement",
@@ -3583,7 +3583,7 @@
       "prenuptial-agreement": {
         "title": "Prenuptial Agreement",
         "category": "Family Law",
-        "description": "Define asset ownership, debt liability, and spousal rights before marriage with a legally-structured structured prenuptial draft.",
+        "description": "Define asset ownership, debt liability, and spousal rights before marriage with a legally structured prenuptial draft.",
         "fields": {
           "party1_name": "Party One Full Name",
           "party1_dob": "Party One Date of Birth",
@@ -3626,7 +3626,7 @@
       "living-will-advance-directive": {
         "title": "Living Will & Advance Directive",
         "category": "Medical",
-        "description": "Declare your end-of-life medical wishes, appoint a healthcare proxy, and specify treatment preferences with a legally-binding advance directive.",
+        "description": "Declare your end-of-life medical wishes, appoint a healthcare proxy, and specify treatment preferences with a legally structured advance directive.",
         "fields": {
           "principal_name": "Principal (Your) Full Name",
           "principal_dob": "Date of Birth",
@@ -3726,7 +3726,7 @@
       "last-will-testament": {
         "title": "Last Will & Testament",
         "category": "Estate",
-        "description": "Establish a legally-binding last will declaring the distribution of your estate, appointment of executor, and guardianship of minor children.",
+        "description": "Establish a last will declaring the distribution of your estate, appointment of executor, and guardianship of minor children.",
         "fields": {
           "testator_name": "Testator (Your) Full Name",
           "testator_dob": "Date of Birth",

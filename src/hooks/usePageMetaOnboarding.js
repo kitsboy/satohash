@@ -16,7 +16,7 @@ const TITLES = {
   signatures: 'Signature Flow',
   certificates: 'Certificate Templates',
   admin: 'Admin Console',
-  'notary-templates': 'Notary Templates',
+  'notary-templates': 'Templates',
   'contract-editor': 'Contract Editor'
 }
 

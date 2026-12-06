@@ -398,7 +398,7 @@
       },
       "blockTime": {
         "term": "Block Time",
-        "def": "Wastani wa muda kati ya vizuizi vya Bitcoin (takriban dakika 10). Muhuri wa muda wa kizuizi kinachojumuisha uthibitisho wako huamua wakati wa uthibitishaji."
+        "def": "Wastani wa muda kati ya vizuizi vya Bitcoin (takriban dakika 10). Muhuri wa muda wa kizuizi kinachojumuisha uthibitisho wako huamua wakati unafungwa."
       },
       "mempool": {
         "term": "Mempool",
@@ -991,7 +991,7 @@
   "contributePage": {
     "hero": {
       "title": "Changia Satohash",
-      "subtitle": "Uthibitishaji wa Bitcoin wa chanzo wazi — ulijengwa na jumuiya, kwa ukweli huru."
+      "subtitle": "Uwekaji muhuri wa muda wa Bitcoin wa chanzo wazi — ulijengwa na jumuiya, kwa ukweli huru."
     },
     "waysTitle": "Njia za Kuchangia",
     "ways": {
@@ -1090,7 +1090,7 @@
       "browseLibrary": "Tazama maktaba kamili ya violezo",
       "batchDemo": "Jaribu onyesho la uthibitisho kwa kundi",
       "disclaimerTitle": "Onyo la itifaki",
-      "disclaimer": "Satohash ni huduma ya notari ya kriptografia. Tunatoa ushahidi thabiti wa kriptografia wa kuwepo kupitia blockchain ya Bitcoin. Sisi si kampuni ya sheria na hatutoa ushauri wa kisheria. Uthibitisho wote unaozalishwa unaweza kuthibitishwa duniani kote kupitia OpenTimestamps.",
+      "disclaimer": "Satohash ni huduma ya uthibitisho wa kuwepo kwa kriptografia. Tunatoa ushahidi thabiti wa kriptografia wa kuwepo kupitia blockchain ya Bitcoin. Sisi si kampuni ya sheria na hatutoa ushauri wa kisheria. Uthibitisho wote unaozalishwa unaweza kuthibitishwa duniani kote kupitia OpenTimestamps.",
       "aboutTemplate": "Kuhusu kiolezo hiki",
       "tooltip": "Kiolezo hiki kimeboreshwa kwa {{title}}. Kina sehemu maalum za metadata na kufungwa kwa kriptografia kwa vitu vya {{category}}.",
       "categories": {
@@ -1203,7 +1203,7 @@
           "description": "Tamko la ukweli lililoapa, limefungwa kwenye urefu wa kizuizi kwa msimamo wa kisheria.",
           "jurisdiction": "Universal / mahakama",
           "difficulty": "Ya juu",
-          "tag": "Badala ya notari"
+          "tag": "Badala ya muhuri"
         },
         "commercial-lease": {
           "title": "Mkataba wa kukodisha biashara",
@@ -1234,7 +1234,7 @@
           "tag": "Mpya"
         },
         "domain-notary": {
-          "title": "Notari wa umiliki wa kikoa",
+          "title": "Uthibitisho wa Umiliki wa Kikoa",
           "description": "Uthibitisho usiobadilika wa udhibiti wa jina la kikoa na historia ya umiliki.",
           "jurisdiction": "ICANN / kimataifa",
           "difficulty": "Msaada wa kundi",
@@ -1587,7 +1587,7 @@
       },
       "commonLaw": {
         "jurisdiction": "Uingereza / Commonwealth",
-        "standard": "Ushahidi wa hash unaokubalika"
+        "standard": "Ushahidi wa hash; upokeaji huamuliwa kwa muktadha"
       }
     },
     "privacyLabel": "Faragha kwa usanifu",
@@ -1624,7 +1624,7 @@
     "bitcoinIntro": "Seva yoyote ya kati inaweza kudukuliwa, kuzimwa, au kushinikizwa kufuta rekodi. Bitcoin haiwezi.",
     "facts": {
       "uptime": "Bitcoin imefanya kazi bila kukatika tangu 3 Januari 2009",
-      "nodes": "Nodi kamili ~18,000 duniani zinathibitisha kila muamala",
+      "nodes": "Maelfu ya nodi huru za Bitcoin huthibitisha kila bloku",
       "rewrite": "Kuandika upya bloku ya Bitcoin kunahitaji 51% ya nguvu ya uchimbaji duniani — haiwezekani kiuchumi",
       "consensus": "Kila bloku inawekwa muhuri wa muda kwa makubaliano ya kimataifa — si seva moja",
       "ots": "OpenTimestamps (opentimestamps.org) ni itifaki wazi — si bidhaa ya Satohash"
@@ -1639,7 +1639,7 @@
     "is": {
       "timestamping": "Huduma ya muhuri wa muda wa kriptografia",
       "evidence": "Zana ya kutengeneza ushahidi",
-      "privacy": "Uthibitisho wa hati unaolinda faragha",
+      "privacy": "Uwekaji muhuri wa muda wa hati unaolinda faragha",
       "anchoring": "Kufunga kwenye blockchain ya Bitcoin"
     },
     "isNot": {
@@ -1649,7 +1649,7 @@
       "liable": "Wajibu wa jinsi uthibitisho unavyotumika"
     },
     "contactProofTitle": "Maswali kuhusu uthibitisho?",
-    "contactProofBody": "Wasiliana na timu yetu ya kisheria kuhusu uhalali wa uthibitisho, kuwasilisha mahakamani, au nyaraka za uzingatiaji.",
+    "contactProofBody": "Wasiliana na timu yetu kuhusu uhalali wa uthibitisho, utunzaji wa ushahidi, au nyaraka za uzingatiaji.",
     "contactDeleteTitle": "Maombi ya kufuta data",
     "contactDeleteBody": "Kuomba kufutwa kwa metadata yako (hash na majina ya faili), wasiliana na timu yetu ya faragha. Kumbuka: data iliyofungwa kwenye Bitcoin ni ya kudumu kwa asili.",
     "terms": "Masharti ya huduma",
@@ -2563,7 +2563,7 @@
         "label": "01 — Tunachofanya",
         "title": "Tunachofanya",
         "p1": "Satohash hutoa uthibitisho huru, wa kriptografia wa kuwepo kwa faili lolote la kidijitali—mikataba, picha, msimbo wa chanzo, matokeo ya modeli za AI, picha za wavuti, au vifurushi vya ukaguzi. Hatuwezi kuhifadhi wala kukagua maudhui yenyewe. Badala yake, tunawezesha mashirika na watu kuunganisha alama ya hisabati ya maudhui hayo kwenye blockchain ya Bitcoin kupitia itifaki huria ya OpenTimestamps, na kutoa uthibitisho unaobebeka ambao wahusika wengine wanaweza kuuthibitisha bila kuamini Satohash kama mlezi wa ukweli.",
-        "p2": "Kwa vitendo: wakati waraka, kifurushi cha uwasilishaji, au kitu cha kidijitali lazima baadaye kistahimili uchunguzi—kutoka kwa wenza, wadhibiti, mahakama, au ukaguzi wa ndani—Satohash hutoa kumbukumbu thabiti, inayoungwa mkono na ushahidi dhabiti wa kriptografia kwamba kitu hicho kilikuwepo katika umbo mahususi wakati mahususi. Huduma imeundwa kwa matumizi ya kila siku kwenye ukingo wa kazi (kisheria, ubunifu, uchunguzi, na uendeshaji), si kama kitu kipya cha mara moja."
+        "p2": "Kwa vitendo: wakati waraka, kifurushi cha uwasilishaji, au kitu cha kidijitali lazima baadaye kistahimili uchunguzi—kutoka kwa wenza, wadhibiti, wakaguzi, au ukaguzi wa ndani—Satohash hutoa kumbukumbu thabiti, inayoungwa mkono na ushahidi dhabiti wa kriptografia kwamba kitu hicho kilikuwepo katika umbo mahususi wakati mahususi. Huduma imeundwa kwa matumizi ya kila siku kwenye ukingo wa kazi (kisheria, ubunifu, uchunguzi, na uendeshaji), si kama kitu kipya cha mara moja."
       },
       "how": {
         "label": "02 — Jinsi inavyofanya kazi",
@@ -2610,7 +2610,7 @@
     "chartsLede": "Mchanganyiko wa mahitaji wa mfano na muda-hadi-uthibitisho dhidi ya njia za kawaida (hadithi ya bidhaa ya mfano — si vipimo vya bili vilivyo hai).",
     "useCases": {
       "creators": "Waumbaji & IP",
-      "legal": "Kisheria / Mahakama",
+      "legal": "Kisheria na Migogoro",
       "journalism": "Uandishi wa habari",
       "enterprise": "Ukaguzi wa biashara",
       "ai": "Asili ya AI"
@@ -2883,9 +2883,9 @@
     }
   },
   "notaryEditorPage": {
-    "listKicker": "Mthibitishaji huru",
-    "listTitle": "Violezo vya notari",
-    "listTooltipTitle": "Kiolezo cha notari",
+    "listKicker": "Uthibitisho wa Kuwepo",
+    "listTitle": "Violezo vya Hati",
+    "listTooltipTitle": "Kiolezo cha Hati",
     "listTooltip": "Muundo wa waraka uliotayarishwa. Jaza sehemu, kisha stempu alama ya SHA-256. Hiki ni rasimu ya kiolezo, si tendo la notari.",
     "listSubtitle": "Jaza kiolezo, kisha stempu alama ya SHA-256 kwenye Bitcoin. Stempu inathibitisha lini baiti hizo zilikuwepo — si nani aliyetia saini, wala kwamba hiki ni tendo la kisheria.",
     "searchPlaceholder": "Tafuta violezo…",
@@ -2895,14 +2895,14 @@
     "openTemplate": "Fungua kiolezo",
     "multiPartyTitle": "Pande nyingi",
     "multiPartyTooltip": "Mikataba inayohitaji saini kutoka pande mbili au zaidi. Stempu bado inathibitisha tu kwamba alama ilikuwepo wakati fulani — si utambulisho wala ridhaa.",
-    "documentTitle": "{{title}} — Violezo vya notari vya Satohash",
-    "listDocumentTitle": "Violezo vya notari — Satohash",
+    "documentTitle": "{{title}} — Violezo vya Satohash",
+    "listDocumentTitle": "Violezo — Satohash",
     "previewTitle": "Hakikisho la waraka",
     "emailPackage": "Tuma kwa barua pepe",
     "downloadPdf": "Pakua PDF",
     "notFilled": "— haijajazwa —",
     "generatedVia": "Imetengenezwa kupitia",
-    "protocolName": "Satohash — Sovereign Notary Protocol",
+    "protocolName": "Satohash — Proof of Existence Protocol",
     "readOnlyPreview": "HAKIKISHO LA KUSOMA TU",
     "demoKicker": "Hakikisho la onyesho",
     "demoBody": "Data ya mfano tu — si ushauri wa kisheria. Stempu inathibitisha lini alama ya SHA-256 ilikuwepo, si nani aliyelijaza fomu hii wala kwamba ni tendo la notari.",
@@ -3140,13 +3140,13 @@
     "preparing": "Inatayarisha kumbukumbu...",
     "downloaded": "Imepakuliwa rasimu {{count}}",
     "downloadFail": "Imeshindwa kutengeneza kumbukumbu. Jaribu tena.",
-    "pdfSubtitle": "Satohash — Sovereign Notary Protocol",
+    "pdfSubtitle": "Satohash — Proof of Existence Protocol",
     "pdfName": "Jina la mkataba",
     "pdfStatus": "Hali",
     "pdfCreated": "Imetengenezwa",
     "pdfUpdated": "Imesasishwa mwisho",
     "pdfContent": "Maudhui",
-    "pdfFooter": "Imetengenezwa kupitia Satohash — Sovereign Notary Protocol",
+    "pdfFooter": "Imetengenezwa kupitia Satohash — Proof of Existence Protocol",
     "statTotal": "Rasimu za ndani",
     "statSecured": "Zilizogongwa",
     "statIntegrity": "Sehemu iliyogongwa",
@@ -3346,8 +3346,8 @@
       "subtitle": "Playground. Bitcoin OpenTimestamps ni hai; minyororo ya ziada ni stubs."
     },
     "aiHub": {
-      "title": "Notari ya AI",
-      "subtitle": "Playground. Fupisha, linganisha, tafuta, na changanua — si bidhaa ya notari hai. Funguo zinabaki kwenye host ya API.",
+      "title": "Zana za Uthibitisho za AI",
+      "subtitle": "Playground. Fupisha, linganisha, tafuta, na changanua — si bidhaa hai. Funguo zinabaki kwenye host ya API.",
       "stampIdPlaceholder": "Id ya muhuri ya hiari ili kuambatisha muhtasari",
       "pasteTextPlaceholder": "Bandika maandishi kufupisha (au acha tupu ikiwa stampId ina metadata)…"
     },
@@ -3380,7 +3380,7 @@
     "resume": "Endelea onboarding mahali ulipoacha.",
     "continueSetup": "Endelea usanidi",
     "securedBy": "Imelindwa na mtandao wa Bitcoin • Kizuizi #{{height}}",
-    "heroTitle": "Notari wa kidijitali",
+    "heroTitle": "Uthibitisho uliofungwa kwenye Bitcoin",
     "heroHighlight": "kwa dunia iliyothibitishwa.",
     "heroSubtitle": "Satohash hutoa ushahidi thabiti wa kriptografia wa kuwepo kwa hati zako muhimu zaidi. Faragha ya ndani, inathibitishwa kimataifa.",
     "startCta": "Anza makubaliano mapya",

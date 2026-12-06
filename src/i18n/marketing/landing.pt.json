@@ -38,7 +38,7 @@
     "satPerVb": "sat/vB",
     "feeNote": "Indicativa · mempool, não é uma taxa Satohash",
     "zeroKnowledge": "O arquivo fica neste dispositivo",
-    "compliance": "Alinhado com eIDAS e ESIGN",
+    "compliance": "Neutro quanto à forma, eIDAS e ESIGN",
     "proofsConfirmed": "{{count}} provas confirmadas",
     "pendingHour": "Um carimbo novo espera cerca de uma hora. Este número é a ponta que o nosso nó está a ler."
   },
@@ -58,11 +58,11 @@
       },
       "court": {
         "title": "Prova válida em tribunal",
-        "body": "As provas Satohash cumprem os requisitos da ESIGN Act (EUA), UETA e eIDAS (UE). O seu carimbo temporal é matematicamente irrefutável."
+        "body": "As provas Satohash são evidência de existência num momento, verificável de forma independente. Podem sustentar uma confiança baseada em evidência ao abrigo da ESIGN, UETA e eIDAS; a admissibilidade e o valor probatório decidem-se em contexto."
       },
       "noMiddleman": {
         "title": "Sem intermediários. Nunca.",
-        "body": "Ao contrário dos notários tradicionais, não há empresa para fechar nem servidor para hackear. O próprio Bitcoin é o notário — com 18.000 nós completos."
+        "body": "Ao contrário do selo de um notário, a sua prova não fica guardada numa única empresa ou servidor — milhares de nós independentes de Bitcoin validam cada bloco, pelo que ninguém pode alterar ou apagar o seu registo em silêncio."
       }
     }
   },
@@ -93,7 +93,7 @@
     "cards": {
       "legal": {
         "title": "Contratos legais",
-        "body": "Prove que o seu contrato existia antes de uma disputa. Sem versões contraditórias em tribunal."
+        "body": "Prove que o seu contrato existia antes de uma disputa — um registo verificável de forma independente de quando o documento estava presente."
       },
       "creative": {
         "title": "Trabalho criativo",
@@ -121,7 +121,7 @@
     "titleLine1": "Cada documento tem uma história.",
     "titleHighlight": "Torne a sua inegável.",
     "subtitle": "Sem conta. Sem cartão de crédito. A sua primeira prova é grátis. Ancorada em Bitcoin em menos de uma hora.",
-    "ctaStamp": "Notarize o seu primeiro documento — Grátis",
+    "ctaStamp": "Carimbe o seu primeiro documento — Grátis",
     "ctaPitch": "Ler o pitch"
   },
   "legal": {

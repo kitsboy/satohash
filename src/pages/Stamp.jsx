@@ -2131,7 +2131,7 @@ export default function Stamp() {
                 <div className="space-y-1">
                   <h3 className="text-xl font-black tracking-tight">Lightning Payment Required</h3>
                   <p className="text-sm" style={{ color: 'var(--text-secondary)' }}>
-                    {(lightningInvoice.amount_msat / 1000).toFixed(0)} sats to notarize this
+                    {(lightningInvoice.amount_msat / 1000).toFixed(0)} sats to stamp this
                     document
                   </p>
                 </div>

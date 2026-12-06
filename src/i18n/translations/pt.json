@@ -48,7 +48,7 @@
     "promissory": "Nota promissória",
     "consulting": "Contrato de consultoria",
     "ip-assignment": "Cessão de propriedade intelectual",
-    "domain-notary": "Notário de propriedade de domínio",
+    "domain-notary": "Prova de titularidade de domínio",
     "web-archive": "Arquivo Snap & Stamp",
     "nda": "Acordo de confidencialidade (NDA)",
     "will": "Testamento",
@@ -189,7 +189,7 @@
     "zkPrivacyDetail": "O ficheiro fica no seu dispositivo. Guardamos só uma impressão, por isso nunca vemos o documento. Não oferecemos redação seletiva.",
     "legallyBinding": "Exequibilidade Jurídica",
     "zkPrivacyPoint": "O ficheiro fica no dispositivo",
-    "legallyBindingDetail": "Em muitas jurisdições, a evidência criptográfica é reconhecida por leis como a ESIGN Act (EUA), UETA (EUA) e eIDAS (UE). Estes enquadramentos estabelecem em geral que um registo eletrónico não deve ser negado efeito jurídico apenas por estar em formato eletrónico. Os carimbos temporais na blockchain fornecem um nível extremamente elevado de «Carimbos Eletrónicos de Tempo» e «Evidência Eletrónica» que podem ser usados em tribunal para refutar alegações de falsificação ou antedatação de documentos.",
+    "legallyBindingDetail": "Em muitas jurisdições, a evidência criptográfica enquadra-se em leis como a ESIGN Act (EUA), UETA (EUA) e eIDAS (UE). Estes enquadramentos estabelecem em geral que um registo eletrónico não deve ser negado efeito jurídico apenas por estar em formato eletrónico. Um carimbo temporal Bitcoin é evidência de existência num momento, verificável de forma independente; não é um carimbo temporal eletrónico qualificado, e a admissibilidade e o valor probatório decidem-se em contexto. Consulte um profissional qualificado.",
     "legalDisclaimer": "O Satohash fornece evidência e ferramentas, não aconselhamento jurídico. Os utilizadores devem consultar a legislação local e um advogado."
   },
   "legal": {
@@ -238,11 +238,11 @@
     "tryTemplate": "Experimente um modelo gratuitamente",
     "features": {
       "title": "Tudo o Que Precisa para Documentos à Prova de Adulteração",
-      "subtitle": "Notarização de nível profissional com Bitcoin e padrões abertos"
+      "subtitle": "Carimbo temporal documental de nível profissional, ancorado em Bitcoin e padrões abertos"
     }
   },
   "templates": {
-    "pageTitle": "Modelos Notariais",
+    "pageTitle": "Modelos",
     "subtitle": "Escolha um modelo para pré-preencher o seu documento e ancorá-lo no Bitcoin",
     "searchPlaceholder": "Pesquisar modelos…",
     "downloadPdf": "Transferir PDF",
@@ -273,7 +273,7 @@
   },
   "forum": {
     "pageTitle": "Fórum",
-    "subtitle": "Discuta notarização, provas Bitcoin e documentos à prova de adulteração.",
+    "subtitle": "Discuta carimbos temporais, provas Bitcoin e documentos à prova de adulteração.",
     "newThread": "Iniciar um Novo Tópico",
     "threadTitle": "Título do tópico",
     "yourName": "O seu nome",
@@ -285,7 +285,7 @@
   },
   "dashboard": {
     "welcome": "Bem-vindo ao Satohash",
-    "welcomeSubtitle": "O seu centro de gestão de documentos à prova de adulteração. Carimbe, verifique e gira todos os seus documentos notarizados num só lugar.",
+    "welcomeSubtitle": "O seu centro de gestão de documentos à prova de adulteração. Carimbe, verifique e gira todos os seus documentos com carimbo temporal num só lugar.",
     "dismiss": "Dispensar",
     "recentActivity": "Atividade Recente",
     "recentHistory": "Carimbos recentes",
@@ -370,7 +370,7 @@
   "access": {
     "signIn": "Iniciar Sessão",
     "title": "Bem-vindo ao Satohash",
-    "subtitle": "O padrão profissional para notarização de documentos ancorados no Bitcoin",
+    "subtitle": "O padrão profissional para provas de existência ancoradas em Bitcoin",
     "getStarted": "Começar",
     "learnMore": "Saber Mais"
   },

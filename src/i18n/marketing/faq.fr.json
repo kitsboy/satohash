@@ -37,7 +37,7 @@
       "id": "legal",
       "category": "legal",
       "q": "La preuve est-elle juridiquement valable ?",
-      "a": "Les horodatages Bitcoin sont vérifiables cryptographiquement et ont été acceptés comme preuve à l'appui dans des procédures judiciaires. La preuve s'aligne sur les concepts de dossier électronique ESIGN et UETA et apporte une preuve cryptographique à l'appui dans les contextes eIDAS — ce n'est ni un horodatage qualifié ni une garantie d'admissibilité. Consultez un conseil qualifié pour votre juridiction."
+      "a": "Les preuves Satohash sont une preuve d'existence à un instant donné, vérifiable de façon indépendante. Elles peuvent étayer une confiance fondée sur des preuves au titre d'ESIGN, de l'UETA et d'eIDAS ; l'admissibilité et la valeur probante s'apprécient dans leur contexte. Une preuve Satohash n'est ni un horodatage électronique qualifié ni un conseil juridique — consultez un conseil qualifié pour votre juridiction."
     },
     {
       "id": "ots",

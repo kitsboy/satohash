@@ -25,7 +25,7 @@ Satohash is a free, private service that anchors cryptographic fingerprints (SHA
 - **Free today** — no account, no credit card, no Lightning required (`REQUIRE_LIGHTNING=false`)
 - **Zero-knowledge** — hashing happens locally in the browser; only the fingerprint is transmitted
 - **Bitcoin-only** — proofs anchor to the Bitcoin blockchain via OpenTimestamps calendars (Alice, Bob, Finney)
-- **Independently verifiable** — aligns with the framework of the ESIGN Act (US), UETA (US), and eIDAS (EU)
+- **Independently verifiable** — proofs are evidence of existence-at-a-time; they may support evidence-based reliance under ESIGN (US), UETA (US), and eIDAS (EU), and admissibility and weight are decided in context
 - **Independently verifiable** — .ots proofs work with opentimestamps.org, the ots CLI, or any OTS-compatible tool, even if Satohash ceases to exist
 
 ## Core pages
@@ -39,8 +39,8 @@ Satohash is a free, private service that anchors cryptographic fingerprints (SHA
 - [Templates](https://satohash.io/templates): free legal/business document templates
 - [API docs](https://api.satohash.io/api-docs): OpenAPI documentation for developers
 - [Donate](https://satohash.io/donate): support Satohash with Lightning (`satohash@breez.tips`) or on-chain
-- [Watch explainer](https://satohash.io/watch): ~84s Kimi/Pippa film — how Bitcoin becomes a civic notary
-- [Pitch](https://satohash.io/pitch): open civic notary for the truth era
+- [Watch explainer](https://satohash.io/watch): ~84s Kimi/Pippa film — how a file's fingerprint is anchored to Bitcoin
+- [Pitch](https://satohash.io/pitch): open, independently verifiable proof of existence
 - [Identity](https://satohash.io/identity): NIP-05 — kimi@giveabit.io (Give A Bit family); public keys at /.well-known/nostr.json; voice @give_bit
 - [Status](https://satohash.io/status): live node, OpenTimestamps calendars, stamps — SoT is api.satohash.io /health and /metrics.json; pending ≠ confirmed
 - [Counsel](https://satohash.io/counsel): Bitcoin-anchored proof of existence for lawyers; independently verifiable OTS; not legal advice
@@ -66,7 +66,7 @@ Satohash is a free, private service that anchors cryptographic fingerprints (SHA
 
 - **Cost**: Free today. 0 sats per stamp. Future: free base (never paywalled) + optional premium tiers (Professional ~2,100 sats/mo, Business ~21,000 sats/mo) + pay-per-use API 1–5 sats/stamp via L402 (planned, not live).
 - **Privacy**: Files never leave the user's device. Only SHA-256 hashes are transmitted. No account, no cookies of ours. What Satohash holds is a hash, an optional label, aggregate page-view counts, and a 24-hour IP record for abuse prevention.
-- **Legal**: Proofs are independently verifiable evidence of existence-at-a-time, aligned with the framework of ESIGN (US), UETA (US), and eIDAS (EU).
+- **Legal**: Proofs are independently verifiable evidence of existence-at-a-time. They may support evidence-based reliance under ESIGN (US), UETA (US), and eIDAS (EU); admissibility and weight are decided in context. Not a qualified electronic time stamp, and not legal advice.
 - **Verification**: Any .ots file can be verified independently via opentimestamps.org or the `ots` CLI — no dependency on Satohash.
 - **Technology**: OpenTimestamps protocol (Alice/Bob/Finney calendars) → Bitcoin blockchain. Own pruned Bitcoin Core node for independent verification.
 - **Alternatives compared**: Unlike DocuSign/Adobe (identity + vendor trust), Satohash proves *existence-at-a-time* with no trusted third party. They complement each other.

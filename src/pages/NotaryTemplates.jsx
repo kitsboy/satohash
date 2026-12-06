@@ -65,7 +65,7 @@ export const TEMPLATES = [
     badge: 'Legal-Grade',
     icon: Heart,
     description:
-      'Define asset ownership, debt liability, and spousal rights before marriage with a legally-structured notarized prenuptial agreement.',
+      'Define asset ownership, debt liability, and spousal rights before marriage with a legally structured prenuptial draft.',
     fields: [
       { id: 'party1_name', label: 'Party One Full Name', type: 'text' },
       { id: 'party1_dob', label: 'Party One Date of Birth', type: 'text' },
@@ -115,7 +115,7 @@ export const TEMPLATES = [
     badge: 'Popular',
     icon: Home,
     description:
-      'Transfer real property ownership with a complete, notarized title deed including legal description, consideration, and covenant terms.',
+      'Transfer real property ownership with a complete title deed draft including legal description, consideration, and covenant terms.',
     fields: [
       { id: 'grantor_name', label: 'Grantor (Seller) Full Name', type: 'text' },
       { id: 'grantor_address', label: 'Grantor Address', type: 'text' },
@@ -156,7 +156,7 @@ export const TEMPLATES = [
     badge: 'Legal-Grade',
     icon: Stethoscope,
     description:
-      'Declare your end-of-life medical wishes, appoint a healthcare proxy, and specify treatment preferences with a legally-binding advance directive.',
+      'Declare your end-of-life medical wishes, appoint a healthcare proxy, and specify treatment preferences with a legally structured advance directive.',
     fields: [
       { id: 'principal_name', label: 'Principal (Your) Full Name', type: 'text' },
       { id: 'principal_dob', label: 'Date of Birth', type: 'text' },
@@ -389,7 +389,7 @@ export const TEMPLATES = [
     badge: 'Legal-Grade',
     icon: ScrollText,
     description:
-      'Establish a legally-binding last will declaring the distribution of your estate, appointment of executor, and guardianship of minor children.',
+      'Establish a last will declaring the distribution of your estate, appointment of executor, and guardianship of minor children.',
     fields: [
       { id: 'testator_name', label: 'Testator (Your) Full Name', type: 'text' },
       { id: 'testator_dob', label: 'Date of Birth', type: 'text' },
@@ -2136,7 +2136,7 @@ export function TemplateEditor({ template, onBack, demoMode = false }) {
     setMeta('meta[property="og:description"]', 'property', 'og:description', loc.description)
 
     return () => {
-      document.title = 'Satohash — Sovereign Notary Protocol'
+      document.title = 'Satohash — Proof of Existence Protocol'
       setMeta(
         'meta[name="description"]',
         'name',

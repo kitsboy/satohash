@@ -38,7 +38,7 @@
     "satPerVb": "sat/vB",
     "feeNote": "Indicatif · mempool, pas un frais Satohash",
     "zeroKnowledge": "Le fichier reste sur cet appareil",
-    "compliance": "Aligné eIDAS et ESIGN",
+    "compliance": "Neutre en forme selon eIDAS et ESIGN",
     "proofsConfirmed": "{{count}} preuves confirmées",
     "pendingHour": "Un nouveau sceau attend environ une heure. Ce nombre est la pointe que lit notre nœud."
   },
@@ -62,7 +62,7 @@
       },
       "noMiddleman": {
         "title": "Aucun intermédiaire. Jamais.",
-        "body": "Contrairement aux notaires traditionnels, il n'y a pas d'entreprise à fermer, pas de serveur à pirater. Bitcoin lui-même est le notaire — 18 000 nœuds complets."
+        "body": "Contrairement au tampon d'un notaire, votre preuve n'est détenue ni par une entreprise ni par un serveur unique — des milliers de nœuds Bitcoin indépendants valident chaque bloc, si bien que personne ne peut modifier ni supprimer votre enregistrement en silence."
       }
     }
   },
@@ -93,7 +93,7 @@
     "cards": {
       "legal": {
         "title": "Contrats juridiques",
-        "body": "Prouvez que votre contrat existait avant un litige. Fini les versions contradictoires au tribunal."
+        "body": "Prouvez que votre contrat existait avant un litige — un enregistrement vérifiable de façon indépendante du moment où le document était présent."
       },
       "creative": {
         "title": "Œuvres créatives",
@@ -121,7 +121,7 @@
     "titleLine1": "Chaque document a une histoire.",
     "titleHighlight": "Rendez-la cryptographiquement attestable.",
     "subtitle": "Aucun compte requis. Aucune carte bancaire. Votre première preuve est gratuite. Ancrée sur Bitcoin en moins d'une heure.",
-    "ctaStamp": "Notariser votre premier document — Gratuit",
+    "ctaStamp": "Horodatez votre premier document — Gratuit",
     "ctaPitch": "Lire le pitch"
   },
   "legal": {

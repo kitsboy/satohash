@@ -37,7 +37,7 @@
       "id": "legal",
       "category": "legal",
       "q": "A prova é legalmente válida?",
-      "a": "Os carimbos temporais Bitcoin são criptograficamente verificáveis e foram aceites em processos legais. A prova cumpre os padrões da ESIGN Act e é compatível com os regulamentos eIDAS. Consulte um conselheiro qualificado para a sua jurisdição."
+      "a": "As provas Satohash são evidência de existência num momento, verificável de forma independente. Podem sustentar uma confiança baseada em evidência ao abrigo da ESIGN, UETA e eIDAS; a admissibilidade e o valor probatório decidem-se em contexto. Uma prova Satohash não é um carimbo temporal eletrónico qualificado nem aconselhamento jurídico — consulte um profissional qualificado para a sua jurisdição."
     },
     {
       "id": "ots",

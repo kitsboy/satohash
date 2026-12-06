@@ -35,7 +35,7 @@ export const translations = {
       more: 'More'
     },
     stamp: {
-      title: 'Notarize Document',
+      title: 'Stamp Document',
       subtitle:
         'The file stays. Calendars write the fingerprint into Bitcoin. Our node checks the block.',
       dropzone: 'Drop file or click to select',
@@ -103,11 +103,11 @@ export const translations = {
       tryTemplate: 'Try a template for free',
       features: {
         title: 'Everything You Need for Tamper-Proof Documents',
-        subtitle: 'Professional-grade notarization powered by Bitcoin and open standards'
+        subtitle: 'Professional-grade document timestamping anchored to Bitcoin and open standards'
       }
     },
     templates: {
-      pageTitle: 'Notary Templates',
+      pageTitle: 'Templates',
       subtitle: 'Choose a template to pre-fill your document and anchor it to Bitcoin',
       searchPlaceholder: 'Search templates…',
       downloadPdf: 'Download PDF',
@@ -156,7 +156,7 @@ export const translations = {
     },
     forum: {
       pageTitle: 'Forum',
-      subtitle: 'Discuss notarization, Bitcoin proofs, and tamper-proof documents.',
+      subtitle: 'Discuss timestamping, Bitcoin proofs, and tamper-evident documents.',
       newThread: 'Start a New Thread',
       threadTitle: 'Thread title',
       yourName: 'Your name',
@@ -170,7 +170,7 @@ export const translations = {
     dashboard: {
       welcome: 'Welcome to Satohash',
       welcomeSubtitle:
-        'Your hub for tamper-proof document management. Stamp, verify, and manage all your notarized documents in one place.',
+        'Your hub for tamper-evident document management. Stamp, verify, and manage all your timestamped documents in one place.',
       dismiss: 'Dismiss',
       recentActivity: 'Recent Activity',
       quickActions: 'Quick Actions',
@@ -228,7 +228,7 @@ export const translations = {
     access: {
       signIn: 'Sign In',
       title: 'Welcome to Satohash',
-      subtitle: 'The professional standard for Bitcoin-anchored document notarization',
+      subtitle: 'The professional standard for Bitcoin-anchored proof of existence',
       getStarted: 'Get Started',
       learnMore: 'Learn More',
       notConnected: 'Not Connected'
@@ -263,7 +263,7 @@ export const translations = {
       trust: 'Centro de Confianza'
     },
     stamp: {
-      title: 'Notarizar Documento',
+      title: 'Sellar Documento',
       subtitle:
         'El archivo se queda. Los calendarios escriben la huella en Bitcoin. Nuestro nodo comprueba el bloque.',
       dropzone: 'Suelta el archivo o haz clic para seleccionar',
@@ -332,11 +332,11 @@ export const translations = {
       tryTemplate: 'Prueba una plantilla gratis',
       features: {
         title: 'Todo lo que Necesitas para Documentos a Prueba de Manipulaciones',
-        subtitle: 'Notarización de nivel profesional con Bitcoin y estándares abiertos'
+        subtitle: 'Sellado de tiempo documental de nivel profesional, anclado a Bitcoin y a estándares abiertos'
       }
     },
     templates: {
-      pageTitle: 'Plantillas Notariales',
+      pageTitle: 'Plantillas',
       subtitle: 'Elige una plantilla para pre-rellenar tu documento y anclarlo a Bitcoin',
       searchPlaceholder: 'Buscar plantillas…',
       downloadPdf: 'Descargar PDF',
@@ -386,7 +386,7 @@ export const translations = {
     forum: {
       pageTitle: 'Foro',
       subtitle:
-        'Debate sobre notarización, pruebas Bitcoin y documentos a prueba de manipulaciones.',
+        'Debate sobre sellado de tiempo, pruebas Bitcoin y documentos a prueba de manipulación.',
       newThread: 'Iniciar un Nuevo Hilo',
       threadTitle: 'Título del hilo',
       yourName: 'Tu nombre',
@@ -400,7 +400,7 @@ export const translations = {
     dashboard: {
       welcome: 'Bienvenido a Satohash',
       welcomeSubtitle:
-        'Tu centro de gestión de documentos a prueba de manipulaciones. Sella, verifica y administra todos tus documentos notarizados en un solo lugar.',
+        'Tu centro de gestión de documentos a prueba de manipulación. Sella, verifica y administra todos tus documentos con sello de tiempo en un solo lugar.',
       dismiss: 'Descartar',
       recentActivity: 'Actividad Reciente',
       quickActions: 'Acciones Rápidas',
@@ -458,7 +458,7 @@ export const translations = {
     access: {
       signIn: 'Iniciar Sesión',
       title: 'Bienvenido a Satohash',
-      subtitle: 'El estándar profesional para la notarización de documentos anclados a Bitcoin',
+      subtitle: 'El estándar profesional para pruebas de existencia ancladas a Bitcoin',
       getStarted: 'Comenzar',
       learnMore: 'Más Información'
     },
@@ -492,7 +492,7 @@ export const translations = {
       trust: 'Centre de confiance'
     },
     stamp: {
-      title: 'Notariser le document',
+      title: 'Horodater le document',
       subtitle:
         'Le fichier reste. Les calendriers écrivent l’empreinte dans Bitcoin. Notre nœud vérifie le bloc.',
       dropzone: 'Déposez un fichier ou cliquez pour sélectionner',
@@ -561,11 +561,11 @@ export const translations = {
       tryTemplate: 'Essayez un modèle gratuitement',
       features: {
         title: "Tout ce qu'il Faut pour des Documents Inviolables",
-        subtitle: 'Notarisation professionnelle propulsée par Bitcoin et des standards ouverts'
+        subtitle: 'Horodatage documentaire de qualité professionnelle, ancré sur Bitcoin et des standards ouverts'
       }
     },
     templates: {
-      pageTitle: 'Modèles Notariaux',
+      pageTitle: 'Modèles',
       subtitle: "Choisissez un modèle pour pré-remplir votre document et l'ancrer sur Bitcoin",
       searchPlaceholder: 'Rechercher des modèles…',
       downloadPdf: 'Télécharger PDF',
@@ -614,7 +614,7 @@ export const translations = {
     },
     forum: {
       pageTitle: 'Forum',
-      subtitle: 'Discutez de notarisation, de preuves Bitcoin et de documents inviolables.',
+      subtitle: "Discutez d'horodatage, de preuves Bitcoin et de documents inviolables.",
       newThread: 'Démarrer un Nouveau Fil',
       threadTitle: 'Titre du fil',
       yourName: 'Votre nom',
@@ -628,7 +628,7 @@ export const translations = {
     dashboard: {
       welcome: 'Bienvenue sur Satohash',
       welcomeSubtitle:
-        'Votre centre de gestion de documents inviolables. Tamponnez, vérifiez et gérez tous vos documents notarisés en un seul endroit.',
+        'Votre centre de gestion de documents inviolables. Tamponnez, vérifiez et gérez tous vos documents horodatés en un seul endroit.',
       dismiss: 'Ignorer',
       recentActivity: 'Activité Récente',
       quickActions: 'Actions Rapides',
@@ -686,7 +686,7 @@ export const translations = {
     access: {
       signIn: 'Se Connecter',
       title: 'Bienvenue sur Satohash',
-      subtitle: 'Le standard professionnel pour la notarisation de documents ancrés sur Bitcoin',
+      subtitle: "Le standard professionnel de la preuve d'existence ancrée sur Bitcoin",
       getStarted: 'Commencer',
       learnMore: 'En Savoir Plus'
     },
@@ -723,7 +723,7 @@ export const translations = {
       trust: '信任中心'
     },
     stamp: {
-      title: '公证文件',
+      title: '文件盖章',
       subtitle: '文件留下。日历把指纹写入比特币。我们的节点核对那个区块。',
       dropzone: '拖放文件或点击选择',
       hashLabel: 'SHA-256 哈希',
@@ -787,11 +787,11 @@ export const translations = {
       tryTemplate: '免费试用模板',
       features: {
         title: '防篡改文件所需的一切',
-        subtitle: '由比特币和开放标准驱动的专业级公证'
+        subtitle: '专业级文档时间戳，锚定于 Bitcoin 与开放标准'
       }
     },
     templates: {
-      pageTitle: '公证模板',
+      pageTitle: '模板',
       subtitle: '选择模板预填文件并将其锚定到比特币',
       searchPlaceholder: '搜索模板…',
       downloadPdf: '下载 PDF',
@@ -838,7 +838,7 @@ export const translations = {
     },
     forum: {
       pageTitle: '论坛',
-      subtitle: '讨论公证、比特币证明和防篡改文件。',
+      subtitle: '讨论时间戳、Bitcoin 证明和防篡改文件。',
       newThread: '发起新话题',
       threadTitle: '话题标题',
       yourName: '您的姓名',
@@ -851,7 +851,7 @@ export const translations = {
     },
     dashboard: {
       welcome: '欢迎使用 Satohash',
-      welcomeSubtitle: '您的防篡改文件管理中心。在一个地方盖章、验证和管理所有公证文件。',
+      welcomeSubtitle: '您的防篡改文件管理中心。在一个地方为文件盖戳、验证并管理所有带时间戳的文件。',
       dismiss: '关闭',
       recentActivity: '最近活动',
       quickActions: '快速操作',
@@ -906,7 +906,7 @@ export const translations = {
     access: {
       signIn: '登录',
       title: '欢迎使用 Satohash',
-      subtitle: '比特币锚定文件公证的专业标准',
+      subtitle: '锚定于 Bitcoin 的存在性证明的专业标准',
       getStarted: '开始使用',
       learnMore: '了解更多'
     },

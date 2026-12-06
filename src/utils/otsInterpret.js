@@ -42,8 +42,8 @@ export function interpretOtsResult({ api, structural, hash, hadOtsFile }) {
       title: 'Success',
       headline: 'Your document fingerprint is anchored on Bitcoin.',
       eli16: block
-        ? `Think of Bitcoin as a public notary book. Your file’s fingerprint was written into that book around block #${block}. Anyone can re-check the .ots later — even without Satohash — and see the same proof.`
-        : 'Think of Bitcoin as a public notary book. Your proof file shows a Bitcoin block record: the fingerprint is on the chain, not only on a temporary timestamp server.',
+        ? `Think of Bitcoin as a public record book. Your file’s fingerprint was written into that book around block #${block}. Anyone can re-check the .ots later — even without Satohash — and see the same proof.`
+        : 'Think of Bitcoin as a public record book. Your proof file shows a Bitcoin block record: the fingerprint is on the chain, not only on a temporary timestamp server.',
       code:
         details || structural?.message || `Verified · block ${block ?? '—'} · hash ${hash || '—'}`
     }

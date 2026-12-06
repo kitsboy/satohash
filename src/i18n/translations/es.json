@@ -48,7 +48,7 @@
     "promissory": "Pagaré",
     "consulting": "Contrato de consultoría",
     "ip-assignment": "Cesión de propiedad intelectual",
-    "domain-notary": "Notaría de propiedad de dominio",
+    "domain-notary": "Prueba de titularidad de dominio",
     "web-archive": "Archivo Snap & Stamp",
     "nda": "Acuerdo de no divulgación (NDA)",
     "will": "Testamento",
@@ -189,7 +189,7 @@
     "zkPrivacyDetail": "El archivo se queda en su dispositivo. Solo guardamos una huella, así que nunca vemos el documento. No ofrecemos redacción selectiva.",
     "legallyBinding": "Exigibilidad Legal",
     "zkPrivacyPoint": "El archivo se queda en el dispositivo",
-    "legallyBindingDetail": "En muchas jurisdicciones, la evidencia criptográfica se reconoce bajo leyes como la Ley ESIGN (EE. UU.) y eIDAS (UE). Estos marcos establecen que un registro electrónico no debe negarse efectos legales solo por estar en formato electrónico. Los sellos de tiempo en blockchain proporcionan un nivel de evidencia extremadamente alto que se puede usar en tribunales para refutar reclamos de falsificación o antedatado.",
+    "legallyBindingDetail": "En muchas jurisdicciones, la evidencia criptográfica se enmarca en leyes como la Ley ESIGN (EE. UU.), UETA (EE. UU.) y eIDAS (UE). Estos marcos establecen que un registro electrónico no debe negarse efectos legales solo por estar en formato electrónico. Un sello de tiempo Bitcoin es evidencia de existencia en un momento, verificable de forma independiente; no es un sello de tiempo electrónico cualificado, y la admisibilidad y el peso probatorio se deciden en contexto. Consulta a un asesor cualificado.",
     "legalDisclaimer": "Satohash proporciona evidencia y herramientas, no asesoramiento legal. Los usuarios deben consultar las leyes locales y un abogado."
   },
   "legal": {
@@ -238,11 +238,11 @@
     "tryTemplate": "Prueba una plantilla gratis",
     "features": {
       "title": "Todo lo que Necesitas para Documentos a Prueba de Manipulaciones",
-      "subtitle": "Notarización de nivel profesional con Bitcoin y estándares abiertos"
+      "subtitle": "Sellado de tiempo documental de nivel profesional, anclado a Bitcoin y a estándares abiertos"
     }
   },
   "templates": {
-    "pageTitle": "Plantillas Notariales",
+    "pageTitle": "Plantillas",
     "subtitle": "Elige una plantilla para pre-rellenar tu documento y anclarlo a Bitcoin",
     "searchPlaceholder": "Buscar plantillas…",
     "downloadPdf": "Descargar PDF",
@@ -273,7 +273,7 @@
   },
   "forum": {
     "pageTitle": "Foro",
-    "subtitle": "Debate sobre notarización, pruebas Bitcoin y documentos a prueba de manipulaciones.",
+    "subtitle": "Debate sobre sellado de tiempo, pruebas Bitcoin y documentos a prueba de manipulación.",
     "newThread": "Iniciar un Nuevo Hilo",
     "threadTitle": "Título del hilo",
     "yourName": "Tu nombre",
@@ -285,7 +285,7 @@
   },
   "dashboard": {
     "welcome": "Bienvenido a Satohash",
-    "welcomeSubtitle": "Tu centro de gestión de documentos a prueba de manipulaciones. Sella, verifica y administra todos tus documentos notarizados en un solo lugar.",
+    "welcomeSubtitle": "Tu centro de gestión de documentos a prueba de manipulación. Sella, verifica y administra todos tus documentos con sello de tiempo en un solo lugar.",
     "dismiss": "Descartar",
     "recentActivity": "Actividad Reciente",
     "recentHistory": "Sellos recientes",
@@ -370,7 +370,7 @@
   "access": {
     "signIn": "Iniciar Sesión",
     "title": "Bienvenido a Satohash",
-    "subtitle": "El estándar profesional para la notarización de documentos anclados a Bitcoin",
+    "subtitle": "El estándar profesional para pruebas de existencia ancladas a Bitcoin",
     "getStarted": "Comenzar",
     "learnMore": "Más Información"
   },

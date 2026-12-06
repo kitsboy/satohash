@@ -48,7 +48,7 @@
     "promissory": "Schuldschein",
     "consulting": "Beratungsvertrag",
     "ip-assignment": "IP-Übertragung",
-    "domain-notary": "Domain-Eigentumsnotar",
+    "domain-notary": "Domain-Eigentumsnachweis",
     "web-archive": "Snap & Stamp Archiv",
     "nda": "Geheimhaltungsvereinbarung (NDA)",
     "will": "Letzter Wille und Testament",
@@ -189,7 +189,7 @@
     "zkPrivacyDetail": "Die Datei bleibt auf Ihrem Gerät. Wir speichern nur einen Fingerabdruck und sehen das Dokument nie. Eine selektive Schwärzung bieten wir nicht an.",
     "legallyBinding": "Rechtliche Durchsetzbarkeit",
     "zkPrivacyPoint": "Die Datei bleibt auf dem Gerät",
-    "legallyBindingDetail": "In vielen Rechtsordnungen wird kryptografischer Beweis durch Gesetze wie den ESIGN Act (USA) und eIDAS (EU) anerkannt. Diese Rahmenwerke besagen im Allgemeinen, dass einem elektronischen Datensatz die Rechtswirkung nicht allein deshalb verweigert werden darf, weil er in elektronischer Form vorliegt. Blockchain-Zeitstempel bieten ein extrem hohes Beweisniveau, das vor Gericht verwendet werden kann, um Behauptungen über Dokumentenfälschung oder Rückdatierung zu widerlegen.",
+    "legallyBindingDetail": "In vielen Rechtsordnungen werden kryptografische Nachweise durch Gesetze wie den ESIGN Act (USA), UETA (USA) und eIDAS (EU) geregelt. Diese Rahmenwerke besagen im Allgemeinen, dass einem elektronischen Datensatz die Rechtswirkung nicht allein deshalb verweigert werden darf, weil er in elektronischer Form vorliegt. Ein Bitcoin-Zeitstempel ist ein unabhängig überprüfbarer Nachweis der Existenz zu einem Zeitpunkt; er ist kein qualifizierter elektronischer Zeitstempel, und Zulässigkeit sowie Beweiswert werden im jeweiligen Kontext entschieden. Ziehen Sie qualifizierten Rechtsrat hinzu.",
     "legalDisclaimer": "Satohash bietet Beweise und Werkzeuge, keine Rechtsberatung. Benutzer müssen lokale Gesetze und einen Anwalt konsultieren."
   },
   "legal": {
@@ -238,11 +238,11 @@
     "tryTemplate": "Vorlage kostenlos ausprobieren",
     "features": {
       "title": "Alles für manipulationssichere Dokumente",
-      "subtitle": "Professionelle Notarisierung mit Bitcoin und offenen Standards"
+      "subtitle": "Professionelles Dokument-Zeitstempeln, verankert auf Bitcoin und offenen Standards"
     }
   },
   "templates": {
-    "pageTitle": "Notarvorlagen",
+    "pageTitle": "Vorlagen",
     "subtitle": "Wählen Sie eine Vorlage, um Ihr Dokument vorab auszufüllen und auf Bitcoin zu verankern",
     "searchPlaceholder": "Vorlagen suchen…",
     "downloadPdf": "PDF herunterladen",
@@ -273,7 +273,7 @@
   },
   "forum": {
     "pageTitle": "Forum",
-    "subtitle": "Diskutieren Sie Notarisierung, Bitcoin-Nachweise und manipulationssichere Dokumente.",
+    "subtitle": "Diskutieren Sie Zeitstempel, Bitcoin-Nachweise und manipulationssichere Dokumente.",
     "newThread": "Neues Thema starten",
     "threadTitle": "Thementitel",
     "yourName": "Ihr Name",
@@ -285,7 +285,7 @@
   },
   "dashboard": {
     "welcome": "Willkommen bei Satohash",
-    "welcomeSubtitle": "Ihre Zentrale für manipulationssichere Dokumente. Stempeln, verifizieren und verwalten Sie alle Ihre notarisierten Dokumente an einem Ort.",
+    "welcomeSubtitle": "Ihre Zentrale für manipulationssichere Dokumente. Stempeln, verifizieren und verwalten Sie alle Ihre zeitgestempelten Dokumente an einem Ort.",
     "dismiss": "Schließen",
     "recentActivity": "Letzte Aktivität",
     "recentHistory": "Letzte Stempel",
@@ -370,7 +370,7 @@
   "access": {
     "signIn": "Anmelden",
     "title": "Willkommen bei Satohash",
-    "subtitle": "Der professionelle Standard für auf Bitcoin verankerte Dokumentennotarisierung",
+    "subtitle": "Der professionelle Standard für Bitcoin-verankerte Existenznachweise",
     "getStarted": "Loslegen",
     "learnMore": "Mehr erfahren"
   },

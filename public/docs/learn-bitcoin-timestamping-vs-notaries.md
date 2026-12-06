@@ -21,7 +21,7 @@ Satohash (via OpenTimestamps) replaces the *date-proof* part of notarization wit
 
 | Aspect | Bitcoin timestamping |
 |--------|----------------------|
-| **Trust** | None required — the proof is anchored in a network of ~18,000 independent full nodes |
+| **Trust** | None required — the proof is anchored in a network of thousands of independent full nodes |
 | **Permanence** | Bitcoin has never been rewritten in its entire history |
 | **Cost** | Free today (Satohash free tier) |
 | **Hours** | 24/7, from any device — anchoring settles at the next Bitcoin block (~60 min), by design |

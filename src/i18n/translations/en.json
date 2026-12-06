@@ -48,7 +48,7 @@
     "promissory": "Promissory Note",
     "consulting": "Consulting Agreement",
     "ip-assignment": "IP Assignment",
-    "domain-notary": "Domain Ownership Notary",
+    "domain-notary": "Domain Ownership Proof",
     "web-archive": "Snap & Stamp Archive",
     "nda": "Non-Disclosure Agreement (NDA)",
     "will": "Last Will & Testament",
@@ -189,7 +189,7 @@
     "zkPrivacyDetail": "The file stays on your device. We store only a fingerprint, so we never see the document. We do not redact parts of a file, and we do not offer that as a feature.",
     "legallyBinding": "Legal Enforceability",
     "zkPrivacyPoint": "The file stays on the device",
-    "legallyBindingDetail": "In many jurisdictions, cryptographic evidence is recognized under laws like the ESIGN Act (US), UETA (US), and eIDAS (EU). These frameworks generally state that an electronic record should not be denied legal effect solely because it is in electronic form. Blockchain timestamps provide an extremely high tier of 'Electronic Time-Stamps' and 'Electronic Evidence' that can be used in court to rebut claims of document forgery or backdating.",
+    "legallyBindingDetail": "In many jurisdictions, cryptographic evidence is addressed by laws like the ESIGN Act (US), UETA (US), and eIDAS (EU). These frameworks generally state that an electronic record should not be denied legal effect solely because it is in electronic form. A Bitcoin timestamp is independently verifiable evidence of existence-at-a-time; it is not a qualified electronic time stamp, and admissibility and weight are decided in context. Consult qualified counsel.",
     "legalDisclaimer": "Satohash provides evidence and tooling, not legal advice. Users must consult local law and counsel."
   },
   "legal": {
@@ -238,11 +238,11 @@
     "tryTemplate": "Try a template for free",
     "features": {
       "title": "Everything You Need for Tamper-Proof Documents",
-      "subtitle": "Professional-grade notarization powered by Bitcoin and open standards"
+      "subtitle": "Professional-grade document timestamping anchored to Bitcoin and open standards"
     }
   },
   "templates": {
-    "pageTitle": "Notary Templates",
+    "pageTitle": "Templates",
     "subtitle": "Choose a template to pre-fill your document and anchor it to Bitcoin",
     "searchPlaceholder": "Search templates…",
     "downloadPdf": "Download PDF",
@@ -273,7 +273,7 @@
   },
   "forum": {
     "pageTitle": "Forum",
-    "subtitle": "Discuss notarization, Bitcoin proofs, and tamper-proof documents.",
+    "subtitle": "Discuss timestamping, Bitcoin proofs, and tamper-evident documents.",
     "newThread": "Start a New Thread",
     "threadTitle": "Thread title",
     "yourName": "Your name",
@@ -285,7 +285,7 @@
   },
   "dashboard": {
     "welcome": "Welcome to Satohash",
-    "welcomeSubtitle": "Your hub for tamper-proof document management. Stamp, verify, and manage all your notarized documents in one place.",
+    "welcomeSubtitle": "Your hub for tamper-evident document management. Stamp, verify, and manage all your timestamped documents in one place.",
     "dismiss": "Dismiss",
     "recentActivity": "Recent Activity",
     "recentHistory": "Recent stamps",
@@ -370,7 +370,7 @@
   "access": {
     "signIn": "Sign In",
     "title": "Welcome to Satohash",
-    "subtitle": "The professional standard for Bitcoin-anchored document notarization",
+    "subtitle": "The professional standard for Bitcoin-anchored proof of existence",
     "getStarted": "Get Started",
     "learnMore": "Learn More"
   },

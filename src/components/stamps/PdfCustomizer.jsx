@@ -151,7 +151,7 @@ export default function PdfCustomizer({ isOpen, onClose, contract, stampData }) 
         doc.setFont(font, 'normal')
         doc.setFontSize(10)
         doc.setTextColor(100, 100, 120)
-        doc.text('Notarized via OpenTimestamps on the Bitcoin Blockchain', W / 2, 62, {
+        doc.text('Timestamped via OpenTimestamps on the Bitcoin blockchain', W / 2, 62, {
           align: 'center'
         })
         doc.setDrawColor(220, 180, 50)
@@ -241,7 +241,7 @@ export default function PdfCustomizer({ isOpen, onClose, contract, stampData }) 
         doc.setFont(font, 'normal')
         doc.setFontSize(7)
         doc.setTextColor(150, 150, 170)
-        doc.text(`Satohash Notary — satohash.io — Page ${i} of ${pc}`, W / 2, H - 8, {
+        doc.text(`Satohash — satohash.io — Page ${i} of ${pc}`, W / 2, H - 8, {
           align: 'center'
         })
       }
@@ -347,7 +347,7 @@ export default function PdfCustomizer({ isOpen, onClose, contract, stampData }) 
                   ],
                   ['Case Number', caseNumber, setCaseNumber, '24-CV-12345'],
                   ['Jurisdiction', jurisdiction, setJurisdiction, 'California, United States'],
-                  ['Authorized Signatory', notaryName, setNotaryName, 'Full legal name']
+                  ['Signatory (optional)', notaryName, setNotaryName, 'Full legal name']
                 ].map(([l, v, s, ph]) => (
                   <div key={l}>
                     <label

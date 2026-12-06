@@ -103,7 +103,7 @@ export default function LeftRailNav() {
       items: filterMvp([{ name: t('nav', 'dashboard'), path: '/dashboard', icon: Globe }])
     },
     {
-      label: 'NOTARIZE',
+      label: 'STAMP',
       items: [
         { name: t('nav', 'stamp'), path: '/stamp', icon: Fingerprint },
         { name: t('nav', 'verify'), path: '/verify', icon: ShieldCheck },
@@ -179,7 +179,7 @@ export default function LeftRailNav() {
               className="mt-[3px] text-[9px] leading-none font-semibold tracking-[0.2em] uppercase"
               style={{ color: 'var(--text-secondary)', opacity: 0.6 }}
             >
-              Sovereign Notary Protocol
+              Proof of Existence Protocol
             </span>
           </div>
         </Link>

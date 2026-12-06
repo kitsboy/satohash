@@ -20,7 +20,7 @@ Every one of those has a weakness. Bitcoin changes the game because the proof li
 
 ## Why Bitcoin specifically
 
-- **~18,000 independent full nodes** — no single point of failure or control.
+- **thousands of independent full nodes** — no single point of failure or control.
 - **Never rewritten in 15+ years** — the longest-running public integrity anchor on Earth.
 - **Verifiable by anyone** — a court, a researcher, or a citizen can check without trusting the archive.
 - **Timestamp is global** — the block height is a universal "as of" date, not a local server's clock.

@@ -38,7 +38,7 @@
     "satPerVb": "sat/vB",
     "feeNote": "Indicative · mempool, not a Satohash fee",
     "zeroKnowledge": "File stays on this device",
-    "compliance": "eIDAS & ESIGN Aligned",
+    "compliance": "eIDAS & ESIGN form-neutral",
     "proofsConfirmed": "{{count}} Proofs Confirmed",
     "pendingHour": "A new stamp waits about an hour. This number is the tip our node is reading."
   },
@@ -58,11 +58,11 @@
       },
       "court": {
         "title": "Independently Verifiable Evidence",
-        "body": "Satohash proofs are independently verifiable electronic evidence of existence-at-a-time, aligned with the framework of the ESIGN Act (US), UETA, and eIDAS (EU)."
+        "body": "Satohash proofs are independently verifiable evidence of existence-at-a-time. They may support evidence-based reliance under ESIGN, UETA, and eIDAS; admissibility and weight are decided in context."
       },
       "noMiddleman": {
         "title": "No Middleman. Ever.",
-        "body": "Unlike traditional notaries, there's no company to shut down, no server to hack. Bitcoin itself is the notary — 18,000 full nodes strong."
+        "body": "Unlike a notary's stamp, your proof isn't held by a single company or server — thousands of independent Bitcoin nodes validate every block, so nobody can silently alter or delete your record."
       }
     }
   },
@@ -93,7 +93,7 @@
     "cards": {
       "legal": {
         "title": "Legal Contracts",
-        "body": "Prove your contract existed before a dispute. No he-said-she-said in court."
+        "body": "Prove your contract existed before a dispute — an independently verifiable record of when the document was present."
       },
       "creative": {
         "title": "Creative Work",
@@ -156,7 +156,7 @@
     "titleLine1": "Every Document Has a Story.",
     "titleHighlight": "Make Yours Undeniable.",
     "subtitle": "No account required. No credit card. Your first proof is free. Anchored to Bitcoin in under an hour.",
-    "ctaStamp": "Notarize Your First Document — Free",
+    "ctaStamp": "Stamp Your First Document — Free",
     "ctaPitch": "Read the Pitch"
   },
   "legal": {

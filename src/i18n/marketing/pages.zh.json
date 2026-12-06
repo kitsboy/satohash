@@ -398,7 +398,7 @@
       },
       "blockTime": {
         "term": "Block Time",
-        "def": "Bitcoin 区块之间的平均时间（约 10 分钟）。包含您证明的区块时间戳决定公证时间。"
+        "def": "Bitcoin 区块之间的平均时间（约 10 分钟）。包含您证明的区块时间戳决定其锚定时间。"
       },
       "mempool": {
         "term": "Mempool",
@@ -465,7 +465,12 @@
       "openSource": {
         "title": "开源保障",
         "body": "Satohash 完整源代码在 GitHub 上以 MIT 许可证公开。任何人都可以审计、Fork 或自托管。",
-        "items": ["MIT 许可开源", "公开 GitHub 仓库", "社区代码审查", "支持通过 Docker 自托管"]
+        "items": [
+          "MIT 许可开源",
+          "公开 GitHub 仓库",
+          "社区代码审查",
+          "支持通过 Docker 自托管"
+        ]
       }
     },
     "disclosure": {
@@ -514,7 +519,12 @@
       "mobile": {
         "title": "移动端就绪",
         "desc": "证明页面完全响应式，可在任何设备上使用。",
-        "features": ["响应式验证页面", "PWA 可安装到 iOS/Android", "证明 QR 码分享", "深度链接支持"]
+        "features": [
+          "响应式验证页面",
+          "PWA 可安装到 iOS/Android",
+          "证明 QR 码分享",
+          "深度链接支持"
+        ]
       }
     },
     "codeSamples": {
@@ -674,19 +684,34 @@
         "name": "免费",
         "price": "$0",
         "unit": "现已上线",
-        "features": ["无每日配额", "OTS Bitcoin 证明", "下载 .ots 文件", "社区支持"]
+        "features": [
+          "无每日配额",
+          "OTS Bitcoin 证明",
+          "下载 .ots 文件",
+          "社区支持"
+        ]
       },
       "pro": {
         "name": "Pro",
         "price": "Staging",
         "unit": "未上线",
-        "features": ["今天不计费", "付费墙关闭", "付费上线后才有 Webhooks", "见 /pricing"]
+        "features": [
+          "今天不计费",
+          "付费墙关闭",
+          "付费上线后才有 Webhooks",
+          "见 /pricing"
+        ]
       },
       "enterprise": {
         "name": "Enterprise",
         "price": "联系",
         "unit": "合作伙伴通道",
-        "features": ["不是上线的付费 API", "合作伙伴通道", "写信 hello@giveabit.io", "见 /pricing"]
+        "features": [
+          "不是上线的付费 API",
+          "合作伙伴通道",
+          "写信 hello@giveabit.io",
+          "见 /pricing"
+        ]
       },
       "creditsTitle": "什么是 API 点数？",
       "creditsBody": "API 点数是面向日后付费盖戳的 staging 预付设想——未上线。今天每次盖戳都免费。Lightning / L402 计费已构建，但在通道注资前关闭。",
@@ -966,7 +991,7 @@
   "contributePage": {
     "hero": {
       "title": "贡献 Satohash",
-      "subtitle": "开源 Bitcoin 公证——由社区构建，为主权真相服务。"
+      "subtitle": "开源 Bitcoin 时间戳——由社区构建，为主权真相服务。"
     },
     "waysTitle": "贡献方式",
     "ways": {
@@ -1065,7 +1090,7 @@
       "browseLibrary": "浏览完整模板库",
       "batchDemo": "试用批量证明演示",
       "disclaimerTitle": "协议声明",
-      "disclaimer": "Satohash 是加密公证服务。我们通过 Bitcoin 区块链提供强有力的密码学存在证据。我们不是律师事务所，不提供法律建议。所有生成的证明均可经由 OpenTimestamps 在全球验证。",
+      "disclaimer": "Satohash 是加密存在性证明服务。我们通过 Bitcoin 区块链提供强有力的密码学存在证据。我们不是律师事务所，不提供法律建议。所有生成的证明均可经由 OpenTimestamps 在全球验证。",
       "aboutTemplate": "关于此模板",
       "tooltip": "此模板针对 {{title}} 优化。它包含自定义元数据字段，以及适用于 {{category}} 工件的加密锚定。",
       "categories": {
@@ -1178,7 +1203,7 @@
           "description": "锚定到区块高度的宣誓事实陈述，用于法律依据。",
           "jurisdiction": "通用 / 司法",
           "difficulty": "高级",
-          "tag": "公证替代"
+          "tag": "时间戳替代"
         },
         "commercial-lease": {
           "title": "商业租赁",
@@ -1209,7 +1234,7 @@
           "tag": "新"
         },
         "domain-notary": {
-          "title": "域名所有权公证",
+          "title": "域名所有权证明",
           "description": "域名控制与所有权历史的已锚定证明。",
           "jurisdiction": "ICANN / 全球",
           "difficulty": "批量支持",
@@ -1562,7 +1587,7 @@
       },
       "commonLaw": {
         "jurisdiction": "英国 / 英联邦",
-        "standard": "基于哈希的证据可采"
+        "standard": "基于哈希的证据；可采性需结合情境判断"
       }
     },
     "privacyLabel": "架构即隐私",
@@ -1599,7 +1624,7 @@
     "bitcoinIntro": "任何中心服务器都可能被入侵、关闭或被迫删除记录。Bitcoin 不能。",
     "facts": {
       "uptime": "Bitcoin 自 2009 年 1 月 3 日起持续运行、无停机",
-      "nodes": "全球约 18,000 个全节点验证每笔交易",
+      "nodes": "数千个独立的 Bitcoin 节点验证每一个区块",
       "rewrite": "改写一个 Bitcoin 区块需要全球 51% 的算力——在经济上不可能",
       "consensus": "每个区块由全球共识打上时间戳——而非任何单一服务器",
       "ots": "OpenTimestamps（opentimestamps.org）是开放协议——不是 Satohash 产品"
@@ -1614,7 +1639,7 @@
     "is": {
       "timestamping": "密码学时间戳服务",
       "evidence": "证据生成工具",
-      "privacy": "保护隐私的文件存证",
+      "privacy": "保护隐私的文件时间戳",
       "anchoring": "Bitcoin 区块链锚定"
     },
     "isNot": {
@@ -1624,7 +1649,7 @@
       "liable": "对证明使用方式承担责任"
     },
     "contactProofTitle": "关于证明有疑问？",
-    "contactProofBody": "如有证明效力、法庭提交或合规文件方面的问题，请联系我们的法律团队。",
+    "contactProofBody": "如有证明效力、证据处理或合规文件方面的问题，请联系我们的团队。",
     "contactDeleteTitle": "数据删除请求",
     "contactDeleteBody": "如需删除元数据（哈希与文件名），请联系隐私团队。注意：锚定在 Bitcoin 上的数据本质上是永久的。",
     "terms": "服务条款",
@@ -2538,7 +2563,7 @@
         "label": "01 — 我们做什么",
         "title": "我们做什么",
         "p1": "Satohash 为任何数字文件提供独立的密码学存在证明—合同、照片、源代码、AI 模型输出、网页截取或审计包。我们不存储、也不审阅底层内容。我们让组织和个人通过开放的 OpenTimestamps 协议，把该内容的数学指纹绑定到 Bitcoin 区块链，生成第三方无需把 Satohash 当作真相托管方即可验证的可携证明。",
-        "p2": "实际而言：当一份文件、交付包或数字制品日后必须经受对手方、监管机构、法院或内部审计的审视时，Satohash 提供一份耐久、由强密码学证据支撑的记录——该制品曾以特定形态存在于特定时刻。这项服务是为日常工作边缘（法律、创作、调查与运营）设计的，而不是一次性的新鲜玩意。"
+        "p2": "实际而言：当一份文件、交付包或数字制品日后必须经受对手方、监管机构、审计人员或内部审计的审视时，Satohash 提供一份耐久、由强密码学证据支撑的记录——该制品曾以特定形态存在于特定时刻。这项服务是为日常工作边缘（法律、创作、调查与运营）设计的，而不是一次性的新鲜玩意。"
       },
       "how": {
         "label": "02 — 如何运作",
@@ -2585,7 +2610,7 @@
     "chartsLede": "示意性的需求构成，以及相对传统路径的出证时间（产品故事示意 — 不是实时计费指标）。",
     "useCases": {
       "creators": "创作者与 IP",
-      "legal": "法律 / 法庭",
+      "legal": "法律与争议",
       "journalism": "新闻",
       "enterprise": "企业审计",
       "ai": "AI 来源"
@@ -2858,9 +2883,9 @@
     }
   },
   "notaryEditorPage": {
-    "listKicker": "主权公证",
-    "listTitle": "公证模板",
-    "listTooltipTitle": "公证模板",
+    "listKicker": "存在性证明",
+    "listTitle": "文档模板",
+    "listTooltipTitle": "文档模板",
     "listTooltip": "预置的文档结构。填写字段，然后为 SHA-256 指纹盖戳。这是模板草稿，不是公证行为。",
     "listSubtitle": "填写模板，然后在 Bitcoin 上为 SHA-256 指纹盖戳。盖戳证明这些字节何时存在 — 不证明谁签了名，也不证明这是法律行为。",
     "searchPlaceholder": "搜索模板…",
@@ -2870,14 +2895,14 @@
     "openTemplate": "打开模板",
     "multiPartyTitle": "多方",
     "multiPartyTooltip": "需要两方或以上签名的合同。盖戳仍只证明指纹在某一时刻存在 — 不证明身份或同意。",
-    "documentTitle": "{{title}} — Satohash 公证模板",
-    "listDocumentTitle": "公证模板 — Satohash",
+    "documentTitle": "{{title}} — Satohash 模板",
+    "listDocumentTitle": "模板 — Satohash",
     "previewTitle": "文档预览",
     "emailPackage": "邮件发送",
     "downloadPdf": "下载 PDF",
     "notFilled": "— 未填写 —",
     "generatedVia": "生成于",
-    "protocolName": "Satohash — Sovereign Notary Protocol",
+    "protocolName": "Satohash — Proof of Existence Protocol",
     "readOnlyPreview": "只读预览",
     "demoKicker": "演示预览",
     "demoBody": "仅为示例数据 — 不是法律建议。盖戳证明 SHA-256 指纹何时存在，不证明谁填写了此表，也不证明这是公证行为。",
@@ -3115,13 +3140,13 @@
     "preparing": "正在准备归档...",
     "downloaded": "已下载 {{count}} 份草稿",
     "downloadFail": "无法生成归档。请重试。",
-    "pdfSubtitle": "Satohash — Sovereign Notary Protocol",
+    "pdfSubtitle": "Satohash — Proof of Existence Protocol",
     "pdfName": "合同名称",
     "pdfStatus": "状态",
     "pdfCreated": "创建时间",
     "pdfUpdated": "上次更新",
     "pdfContent": "内容",
-    "pdfFooter": "由 Satohash — Sovereign Notary Protocol 生成",
+    "pdfFooter": "由 Satohash — Proof of Existence Protocol 生成",
     "statTotal": "本地草稿",
     "statSecured": "已盖章",
     "statIntegrity": "已盖章占比",
@@ -3321,8 +3346,8 @@
       "subtitle": "Playground。Bitcoin OpenTimestamps 已上线；其他链是 stubs。"
     },
     "aiHub": {
-      "title": "AI 公证",
-      "subtitle": "Playground。摘要、比较、搜索与扫描 — 不是上线的公证产品。密钥留在 API 主机上。",
+      "title": "AI 证明工具",
+      "subtitle": "Playground。摘要、比较、搜索与扫描——不是上线产品。密钥留在 API 主机上。",
       "stampIdPlaceholder": "可选盖章 id，用于附加摘要",
       "pasteTextPlaceholder": "粘贴要摘要的文本（若 stampId 已有元数据可留空）…"
     },
@@ -3355,7 +3380,7 @@
     "resume": "从上次中断的引导处继续。",
     "continueSetup": "继续设置",
     "securedBy": "由 Bitcoin 网络保障 • 区块 #{{height}}",
-    "heroTitle": "数字公证",
+    "heroTitle": "锚定于 Bitcoin 的证明",
     "heroHighlight": "面向已验证的世界。",
     "heroSubtitle": "Satohash 为您最关键的文件提供强有力的密码学存在证据。本地隐私，全球可核验。",
     "startCta": "开始新协议",

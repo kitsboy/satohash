@@ -18,7 +18,7 @@ export default {
     more: 'Mais'
   },
   stamp: {
-    title: 'Notarizar Documento',
+    title: 'Carimbar Documento',
     subtitle:
       'O arquivo fica. Os calendários escrevem a impressão no Bitcoin. O nosso nó confere o bloco.',
     dropzone: 'Largue o ficheiro ou clique para selecionar',
@@ -86,11 +86,11 @@ export default {
     tryTemplate: 'Experimente um modelo gratuitamente',
     features: {
       title: 'Tudo o Que Precisa para Documentos à Prova de Adulteração',
-      subtitle: 'Notarização de nível profissional com Bitcoin e padrões abertos'
+      subtitle: 'Carimbo temporal documental de nível profissional, ancorado em Bitcoin e padrões abertos'
     }
   },
   templates: {
-    pageTitle: 'Modelos Notariais',
+    pageTitle: 'Modelos',
     subtitle: 'Escolha um modelo para pré-preencher o seu documento e ancorá-lo no Bitcoin',
     searchPlaceholder: 'Pesquisar modelos…',
     downloadPdf: 'Transferir PDF',
@@ -139,7 +139,7 @@ export default {
   },
   forum: {
     pageTitle: 'Fórum',
-    subtitle: 'Discuta notarização, provas Bitcoin e documentos à prova de adulteração.',
+    subtitle: 'Discuta carimbos temporais, provas Bitcoin e documentos à prova de adulteração.',
     newThread: 'Iniciar um Novo Tópico',
     threadTitle: 'Título do tópico',
     yourName: 'O seu nome',
@@ -153,7 +153,7 @@ export default {
   dashboard: {
     welcome: 'Bem-vindo ao Satohash',
     welcomeSubtitle:
-      'O seu centro de gestão de documentos à prova de adulteração. Carimbe, verifique e gira todos os seus documentos notarizados num só lugar.',
+      'O seu centro de gestão de documentos à prova de adulteração. Carimbe, verifique e gira todos os seus documentos com carimbo temporal num só lugar.',
     dismiss: 'Dispensar',
     recentActivity: 'Atividade Recente',
     quickActions: 'Ações Rápidas',
@@ -211,7 +211,7 @@ export default {
   access: {
     signIn: 'Iniciar Sessão',
     title: 'Bem-vindo ao Satohash',
-    subtitle: 'O padrão profissional para notarização de documentos ancorados no Bitcoin',
+    subtitle: 'O padrão profissional para provas de existência ancoradas em Bitcoin',
     getStarted: 'Começar',
     learnMore: 'Saber Mais'
   },

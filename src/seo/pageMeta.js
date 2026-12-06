@@ -208,37 +208,37 @@ export const pageMeta = {
   },
   comparison: {
     en: {
-      title: 'Compare Satohash vs Notary & Timestamp Tools',
+      title: 'Compare Satohash vs Notary Services & Timestamp Tools',
       description:
         'Feature matrix: Satohash vs traditional notary, Adobe Sign, DocuSign, and raw OpenTimestamps.'
     },
     es: {
-      title: 'Comparar Satohash vs Notaría y Herramientas',
+      title: 'Comparar Satohash vs Servicios Notariales y Herramientas',
       description:
         'Matriz de funciones: Satohash vs notaría tradicional, Adobe Sign, DocuSign y OpenTimestamps.'
     },
     fr: {
-      title: 'Comparer Satohash vs Notaire et Outils',
+      title: 'Comparer Satohash vs Services Notariaux et Outils',
       description:
         'Matrice de fonctionnalités : Satohash vs notaire traditionnel, Adobe Sign, DocuSign et OpenTimestamps.'
     },
     de: {
-      title: 'Satohash vs Notar & Zeitstempel-Tools',
+      title: 'Satohash vs Notardienste & Zeitstempel-Tools',
       description:
         'Feature-Matrix: Satohash vs traditioneller Notar, Adobe Sign, DocuSign und OpenTimestamps.'
     },
     pt: {
-      title: 'Compare Satohash vs Cartório e Ferramentas',
+      title: 'Comparar Satohash vs Serviços Notariais e Ferramentas',
       description:
         'Matriz de recursos: Satohash vs cartório tradicional, Adobe Sign, DocuSign e OpenTimestamps.'
     },
     sw: {
-      title: 'Linganisha Satohash na Notari na Zana',
+      title: 'Linganisha Satohash na Huduma za Notari na Zana',
       description:
         'Jedwali la vipengele: Satohash vs notari ya kawaida, Adobe Sign, DocuSign na OpenTimestamps.'
     },
     zh: {
-      title: '对比 Satohash 与公证和时间戳工具',
+      title: '对比 Satohash 与公证服务和时间戳工具',
       description: '功能矩阵：Satohash 与传统公证、Adobe Sign、DocuSign 和 OpenTimestamps 对比。'
     }
   },
@@ -318,27 +318,27 @@ export const pageMeta = {
   },
   glossary: {
     en: {
-      title: 'Glossary — Bitcoin Notarization Terms',
+      title: 'Glossary — Bitcoin Timestamping Terms',
       description:
         'Definitions for SHA-256, OpenTimestamps, Merkle trees, NIP-05, BOLT-12, and blockchain proof terminology.'
     },
     es: {
-      title: 'Glosario — Términos de Notarización Bitcoin',
+      title: 'Glosario — Términos de Sellado de Tiempo Bitcoin',
       description:
         'Definiciones de SHA-256, OpenTimestamps, árboles Merkle, NIP-05, BOLT-12 y terminología blockchain.'
     },
     fr: {
-      title: 'Glossaire — Termes de Notarisation Bitcoin',
+      title: 'Glossaire — Termes d’Horodatage Bitcoin',
       description:
         'Définitions de SHA-256, OpenTimestamps, arbres Merkle, NIP-05, BOLT-12 et terminologie blockchain.'
     },
     de: {
-      title: 'Glossar — Bitcoin-Notarisierungsbegriffe',
+      title: 'Glossar — Bitcoin-Zeitstempelbegriffe',
       description:
         'Definitionen für SHA-256, OpenTimestamps, Merkle-Bäume, NIP-05, BOLT-12 und Blockchain-Terminologie.'
     },
     pt: {
-      title: 'Glossário — Termos de Notarização Bitcoin',
+      title: 'Glossário — Termos de Carimbo Temporal Bitcoin',
       description:
         'Definições de SHA-256, OpenTimestamps, árvores Merkle, NIP-05, BOLT-12 e terminologia blockchain.'
     },
@@ -348,7 +348,7 @@ export const pageMeta = {
         'Ufafanuzi wa SHA-256, OpenTimestamps, miti ya Merkle, NIP-05, BOLT-12 na istilahi za blockchain.'
     },
     zh: {
-      title: '术语表 — 比特币公证术语',
+      title: '术语表 — 比特币时间戳术语',
       description: 'SHA-256、OpenTimestamps、Merkle 树、NIP-05、BOLT-12 和区块链证明术语的定义。'
     }
   },
@@ -427,37 +427,37 @@ export const pageMeta = {
   },
   templates: {
     en: {
-      title: 'Notary Templates — 16 Free Bitcoin-Ready Forms',
+      title: 'Document Templates — 16 Free Bitcoin-Ready Forms',
       description:
         'Browse 16 legal templates: NDAs, wills, leases, passport attestation, employment contracts. Pre-fill and anchor to Bitcoin instantly.'
     },
     es: {
-      title: 'Plantillas Notariales — 16 Formularios Gratis',
+      title: 'Plantillas de Documentos — 16 Formularios Gratis',
       description:
         'Explore 16 plantillas legales: NDAs, testamentos, pasaportes, arrendamientos. Anclar a Bitcoin al instante.'
     },
     fr: {
-      title: 'Modèles Notariaux — 16 Formulaires Gratuits',
+      title: 'Modèles de Documents — 16 Formulaires Gratuits',
       description:
         'Parcourez 16 modèles juridiques : NDA, testaments, passeports, baux. Ancrez sur Bitcoin instantanément.'
     },
     de: {
-      title: 'Notarvorlagen — 16 Kostenlose Bitcoin-Formulare',
+      title: 'Dokumentvorlagen — 16 Kostenlose Bitcoin-Formulare',
       description:
         '16 Rechtsvorlagen: NDAs, Testamente, Pässe, Mietverträge. Sofort auf Bitcoin verankern.'
     },
     pt: {
-      title: 'Modelos Notariais — 16 Formulários Gratuitos',
+      title: 'Modelos de Documentos — 16 Formulários Gratuitos',
       description:
         'Navegue 16 modelos legais: NDAs, testamentos, passaportes, arrendamentos. Ancore no Bitcoin instantaneamente.'
     },
     sw: {
-      title: 'Violezo vya Notari — Fomu 16 za Bure',
+      title: 'Violezo vya Hati — Fomu 16 za Bure',
       description:
         'Vinjari violezo 16 vya kisheria: NDAs, pasipoti, matakwa, kukodisha. Funga kwenye Bitcoin mara moja.'
     },
     zh: {
-      title: '公证模板 — 16 个免费表格',
+      title: '文档模板 — 16 个免费表格',
       description: '浏览 16 个法律模板：保密协议、护照证明、遗嘱、租赁。即时锚定到比特币。'
     }
   },
@@ -1227,7 +1227,7 @@ export const pageMeta = {
     en: {
       title: 'Terms of Service',
       description:
-        'Satohash terms of use, liability limits, and service agreement for Bitcoin document notarization.'
+        'Satohash terms of use, liability limits, and service agreement for Bitcoin document timestamping.'
     },
     es: {
       title: 'Términos de Servicio',

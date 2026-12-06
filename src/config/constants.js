@@ -57,11 +57,11 @@ export function getPublicBaseUrl() {
 }
 
 export const NAV_LINKS = [
-  { name: 'Vault', path: '/vault', icon: 'Database', group: 'Notary' },
-  { name: 'Stamp', path: '/stamp', icon: 'ShieldCheck', group: 'Notary' },
-  { name: 'Verify', path: '/verify', icon: 'Search', group: 'Notary' },
-  { name: 'Templates', path: '/templates', icon: 'Layout', group: 'Notary' },
-  { name: 'Certificates', path: '/certificates', icon: 'FileText', group: 'Notary' },
+  { name: 'Vault', path: '/vault', icon: 'Database', group: 'Proof' },
+  { name: 'Stamp', path: '/stamp', icon: 'ShieldCheck', group: 'Proof' },
+  { name: 'Verify', path: '/verify', icon: 'Search', group: 'Proof' },
+  { name: 'Templates', path: '/templates', icon: 'Layout', group: 'Proof' },
+  { name: 'Certificates', path: '/certificates', icon: 'FileText', group: 'Proof' },
 
   { name: 'Atlas', path: '/atlas', icon: 'Globe', group: 'Atlas' },
   { name: 'Nodes', path: '/nodes', icon: 'Network', group: 'Atlas' },
