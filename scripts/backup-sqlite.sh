@@ -1,5 +1,5 @@
 #!/bin/bash
-BACKUP_DIR="/root/satohash/backups"
+BACKUP_DIR="/root/projects/satohash/backups"
 VOLUME_PATH=$(docker volume inspect satohash_satohash_data 2>/dev/null | python3 -c "import sys,json; d=json.load(sys.stdin); print(d[0].get('Mountpoint',''))" 2>/dev/null)
 if [ -z "$VOLUME_PATH" ]; then echo "ERROR: volume not found"; exit 1; fi
 mkdir -p "$BACKUP_DIR"
