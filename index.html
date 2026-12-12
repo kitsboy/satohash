@@ -239,6 +239,19 @@
       #root { min-height: 100vh; }
     </style>
     <div id="root"></div>
+    <!-- No-JS fallback: a human with JavaScript off still sees the pitch and the two actions. -->
+    <noscript>
+      <div style="max-width: 720px; margin: 0 auto; padding: 64px 24px; background: #141b25; color: #f1f5f9; font-family: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;">
+        <h1 style="font-size: 2rem; line-height: 1.2; margin: 0 0 16px;">The file stays. The fingerprint goes on Bitcoin.</h1>
+        <p style="font-size: 1.125rem; line-height: 1.6; margin: 0 0 12px;">Satohash fingerprints the file on your device and stamps only that fingerprint on Bitcoin. The file is not uploaded.</p>
+        <p style="font-size: 1rem; line-height: 1.5; margin: 0 0 24px; color: #cbd5e1;">Free. A new stamp waits about an hour, and pending is not confirmed.</p>
+        <p style="margin: 0;">
+          <a href="/stamp" style="color: #F0B429; font-weight: 700; text-decoration: none;">Stamp a file — free</a>
+          <span style="color: #64748b; margin: 0 8px;">·</span>
+          <a href="/verify" style="color: #F0B429; font-weight: 700; text-decoration: none;">Verify a proof</a>
+        </p>
+      </div>
+    </noscript>
     <!-- Stale SW recovery: after deploy, old chunks can resolve to index.html and throw Unexpected token '<' -->
     <script>
       (function () {
@@ -292,4 +305,3 @@
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>
-

@@ -1,5 +1,5 @@
 <!-- AUTO-GENERATED HEADER — do not edit manually -->
-> **Live:** https://satohash.io · **Version:** 5.0.0-ELITE (Build 463) · **Updated:** 2026-12-10
+> **Live:** https://satohash.io · **Version:** 5.0.0-ELITE (Build 464) · **Updated:** 2026-12-12
 > **GitHub:** https://github.com/kitsboy/satohash · Synced by `npm run docs:sync`
 
 # Deploy — canonical
