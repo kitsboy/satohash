@@ -20,6 +20,8 @@
   },
   "pricingPage": {
     "notForSale": "Solo el sello gratis está abierto. Los planes de pago llegan pronto.",
+    "payWithSats": "Pagar con sats",
+    "payWithSatsNote": "Elige cualquier importe en la caja de Give A Bit — financia el sello gratis.",
     "hero": {
       "eyebrow": "Precios",
       "title": "Prueba de existencia,",

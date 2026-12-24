@@ -20,6 +20,8 @@
   },
   "pricingPage": {
     "notForSale": "Só o carimbo grátis está aberto. Os planos pagos chegam em breve.",
+    "payWithSats": "Pagar com sats",
+    "payWithSatsNote": "Escolhe qualquer valor na caixa Give A Bit — financia o carimbo grátis.",
     "hero": {
       "eyebrow": "Preços",
       "title": "Prova de existência,",

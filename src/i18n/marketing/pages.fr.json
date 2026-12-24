@@ -20,6 +20,8 @@
   },
   "pricingPage": {
     "notForSale": "Seul le sceau gratuit est ouvert. Les forfaits payants arrivent bientôt.",
+    "payWithSats": "Payer en sats",
+    "payWithSatsNote": "Choisissez le montant que vous voulez sur la caisse Give A Bit — cela finance le sceau gratuit.",
     "hero": {
       "eyebrow": "Tarifs",
       "title": "Preuve d'existence,",

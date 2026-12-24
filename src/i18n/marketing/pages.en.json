@@ -20,6 +20,8 @@
   },
   "pricingPage": {
     "notForSale": "Only the free stamp is open. The paid plans are coming soon.",
+    "payWithSats": "Pay with sats",
+    "payWithSatsNote": "Pick any amount at the Give A Bit till — it funds the free stamp.",
     "hero": {
       "eyebrow": "Pricing",
       "title": "Proof of Existence,",

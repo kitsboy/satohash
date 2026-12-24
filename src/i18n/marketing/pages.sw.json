@@ -20,6 +20,8 @@
   },
   "pricingPage": {
     "notForSale": "Muhuri wa bure pekee ndio wazi. Mipango ya kulipia inakuja hivi karibuni.",
+    "payWithSats": "Lipa kwa sats",
+    "payWithSatsNote": "Chagua kiasi chochote kwenye kasha la Give A Bit — linafadhili muhuri wa bure.",
     "hero": {
       "eyebrow": "Bei",
       "title": "Uthibitisho wa Kuwepo,",

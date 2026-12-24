@@ -197,6 +197,20 @@ export default function Pricing() {
         <p className="mx-auto mt-10 max-w-xl text-center text-sm text-[var(--text-secondary)]">
           {t('pricingPage.notForSale')}
         </p>
+        <div className="mx-auto mt-6 flex max-w-xl flex-col items-center gap-3 text-center">
+          <a
+            href="https://pay.giveabit.io/"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-testid="pricing-pay-sats"
+            className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-xl bg-[var(--accent-gold)] px-6 text-xs font-black tracking-wider text-black uppercase transition-all hover:bg-[var(--accent-gold)]/90"
+          >
+            {t('pricingPage.payWithSats')} <ArrowRight size={16} />
+          </a>
+          <p className="max-w-sm text-xs leading-relaxed text-[var(--text-secondary)]">
+            {t('pricingPage.payWithSatsNote')}
+          </p>
+        </div>
       </section>
 
       <section className="border-t border-[var(--border)] bg-[var(--bg-secondary)] px-6 py-16">

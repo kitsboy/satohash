@@ -20,6 +20,8 @@
   },
   "pricingPage": {
     "notForSale": "Nur der kostenlose Stempel ist offen. Die bezahlten Pläne kommen später.",
+    "payWithSats": "Mit Sats bezahlen",
+    "payWithSatsNote": "Wähle an der Give A Bit Kasse einen beliebigen Betrag — er finanziert den kostenlosen Stempel.",
     "hero": {
       "eyebrow": "Preise",
       "title": "Existenznachweis,",

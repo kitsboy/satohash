@@ -20,6 +20,8 @@
   },
   "pricingPage": {
     "notForSale": "现在只开放免费戳记。付费方案即将推出。",
+    "payWithSats": "用 sats 支付",
+    "payWithSatsNote": "在 Give A Bit 收银台自选金额——用于资助免费戳记。",
     "hero": {
       "eyebrow": "价格",
       "title": "存在证明，",
