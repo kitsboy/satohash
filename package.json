@@ -72,6 +72,7 @@
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.93.0",
+    "@number-flow/react": "^0.6.2",
     "@radix-ui/react-tooltip": "^1.2.8",
     "@sentry/node": "^10.45.0",
     "@sentry/react": "^10.45.0",
@@ -117,6 +118,7 @@
     "node-fetch": "^3.3.2",
     "nodemailer": "^8.0.7",
     "nostr-tools": "^2.23.3",
+    "number-flow": "^0.6.2",
     "opentimestamps": "file:vendor/opentimestamps",
     "pdf-lib": "^1.17.1",
     "pino": "^10.3.1",

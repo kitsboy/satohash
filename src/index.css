@@ -154,6 +154,20 @@ body {
     --success: var(--accent-success);
     --danger: var(--accent-danger);
     --bg-navbar: rgba(14, 28, 42, 0.85);
+
+    /* ── Shared motion tokens (Apple-grade) ────────────────
+       One curve set, one duration set — mirrors src/lib/motion.js and the
+       family skill references/motion-tokens.md. Same 4 numbers as
+       BezierEasing(x1,y1,x2,y2). Components use these, never a bespoke curve. */
+    --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1); /* entrances, reveals */
+    --ease-in-out-quart: cubic-bezier(0.76, 0, 0.24, 1); /* layout changes */
+    --ease-spring-soft: cubic-bezier(0.34, 1.56, 0.64, 1); /* small pops, toggles */
+    --ease-standard: cubic-bezier(0.4, 0, 0.2, 1); /* subtle UI state */
+    --dur-instant: 120ms;
+    --dur-fast: 180ms;
+    --dur-base: 240ms;
+    --dur-slow: 420ms;
+    --dur-hero: 700ms;
   }
 
   [data-theme='elite'] {

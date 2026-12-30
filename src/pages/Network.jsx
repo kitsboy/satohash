@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
+import { motion, useReducedMotion } from 'framer-motion'
 import {
   Activity,
   Bitcoin,
@@ -16,6 +17,8 @@ import Footer from '../components/layout/Footer'
 import StampChainSteps from '../components/marketing/StampChainSteps'
 import usePageMeta from '../hooks/usePageMeta'
 import { getApiUrl } from '../config/constants'
+import NumberFlow from '@number-flow/react'
+import { numberFlowTiming, staggerContainer, fadeUp } from '../lib/motion'
 
 /** Real Nostr event id only — 64 hex, note1, or nevent1. Never invent. */
 function realNostrEventId(raw) {
@@ -115,6 +118,7 @@ function StatCard({
 export default function Network() {
   const { t } = useTranslation()
   usePageMeta({ page: 'network' })
+  const reduceMotion = useReducedMotion()
 
   useEffect(() => {
     const added = []
@@ -326,95 +330,128 @@ export default function Network() {
       </section>
 
       <section className="mx-auto max-w-5xl px-4 py-10 sm:px-6">
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          <StatCard
-            label={t('networkPage.stat24h')}
-            value={stats?.stamps_created ?? stats?.stamps24h ?? '—'}
-            hint={t('networkPage.stat24hHint')}
-            icon={Fingerprint}
-          />
-          <StatCard
-            label={t('networkPage.statBitcoin')}
-            value={bitcoinError ? '—' : bitcoin?.source || '—'}
-            hint={
-              bitcoinError ? (
-                <>
-                  {t('networkPage.bitcoinLoadError')}
-                  {retryBtn()}
-                </>
-              ) : loading && !bitcoin ? (
-                t('networkPage.loading')
-              ) : bitcoin?.status === 'syncing' ? (
-                t('networkPage.ibdProgress', { pct: bitcoin.progress_pct ?? '—' })
-              ) : bitcoin?.block_height != null ? (
-                t('networkPage.heightHint', { height: bitcoin.block_height })
-              ) : bitcoin ? (
-                t('networkPage.noHeight')
-              ) : (
-                t('networkPage.noNodeData')
-              )
-            }
-            hintDanger={bitcoinError}
-            icon={Bitcoin}
-            color="#f97316"
-          />
-          <StatCard
-            label={t('networkPage.statBlockHeight')}
-            value={bitcoinError ? '—' : (bitcoin?.block_height ?? bitcoin?.headers ?? '—')}
-            hint={
-              bitcoinError ? (
-                <>
-                  {t('networkPage.bitcoinLoadError')}
-                  {retryBtn()}
-                </>
-              ) : loading && !bitcoin ? (
-                t('networkPage.loading')
-              ) : bitcoin?.ibd ? (
-                t('networkPage.syncingHeaders')
-              ) : bitcoin?.block_height != null ? (
-                t('networkPage.liveTip')
-              ) : bitcoin ? (
-                t('networkPage.noHeight')
-              ) : (
-                t('networkPage.noNodeData')
-              )
-            }
-            hintDanger={bitcoinError}
-            icon={Activity}
-            color="#0ea5e9"
-          />
-          <StatCard
-            label={t('networkPage.statCalendars')}
-            value={
-              calsError
-                ? '—'
-                : calendars.length
-                  ? t('networkPage.calendarsUp', { up: calendarsUp, total: calendars.length })
-                  : '—'
-            }
-            hint={
-              calsError ? (
-                <>
-                  {t('networkPage.calendarsLoadError')}
-                  {retryBtn()}
-                </>
-              ) : loading && !cals ? (
-                t('networkPage.loading')
-              ) : calendars.length === 0 ? (
-                t('networkPage.noCalendarStatus')
-              ) : manyCalendarsDown ? (
-                t('networkPage.calendarsDegraded')
-              ) : finneyDown ? (
-                t('networkPage.finneyHint')
-              ) : (
-                t('networkPage.calendarHealth')
-              )
-            }
-            hintDanger={calsError || manyCalendarsDown}
-            icon={Calendar}
-            color="#22d3a5"
-          />
-        </div>
+        <motion.div
+          className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4"
+          variants={staggerContainer}
+          initial={reduceMotion ? false : 'hidden'}
+          whileInView={reduceMotion ? undefined : 'visible'}
+          viewport={{ once: true, margin: '-40px' }}
+        >
+          <motion.div variants={fadeUp(0)}>
+            <StatCard
+              label={t('networkPage.stat24h')}
+              value={stats?.stamps_created ?? stats?.stamps24h ?? '—'}
+              hint={t('networkPage.stat24hHint')}
+              icon={Fingerprint}
+            />
+          </motion.div>
+          <motion.div variants={fadeUp(0.05)}>
+            <StatCard
+              label={t('networkPage.statBitcoin')}
+              value={bitcoinError ? '—' : bitcoin?.source || '—'}
+              hint={
+                bitcoinError ? (
+                  <>
+                    {t('networkPage.bitcoinLoadError')}
+                    {retryBtn()}
+                  </>
+                ) : loading && !bitcoin ? (
+                  t('networkPage.loading')
+                ) : bitcoin?.status === 'syncing' ? (
+                  t('networkPage.ibdProgress', { pct: bitcoin.progress_pct ?? '—' })
+                ) : bitcoin?.block_height != null ? (
+                  t('networkPage.heightHint', { height: bitcoin.block_height.toLocaleString() })
+                ) : bitcoin ? (
+                  t('networkPage.noHeight')
+                ) : (
+                  t('networkPage.noNodeData')
+                )
+              }
+              hintDanger={bitcoinError}
+              icon={Bitcoin}
+              color="#f97316"
+            />
+          </motion.div>
+          <motion.div variants={fadeUp(0.04)}>
+            <StatCard
+              label={t('networkPage.statBlockHeight')}
+              value={
+                bitcoinError
+                  ? '—'
+                  : bitcoin?.block_height != null || bitcoin?.headers != null
+                    ? (() => {
+                        const h = bitcoin?.block_height ?? bitcoin?.headers
+                        return (
+                          <NumberFlow
+                            value={h}
+                            format={{ useGrouping: true, maximumFractionDigits: 0 }}
+                            transformTiming={numberFlowTiming.transform}
+                            opacityTiming={numberFlowTiming.opacity}
+                            // respectMotionPreference is on by default — under
+                            // prefers-reduced-motion the tip lands instantly, and
+                            // the full end state stays visible.
+                          />
+                        )
+                      })()
+                    : '—'
+              }
+              hint={
+                bitcoinError ? (
+                  <>
+                    {t('networkPage.bitcoinLoadError')}
+                    {retryBtn()}
+                  </>
+                ) : loading && !bitcoin ? (
+                  t('networkPage.loading')
+                ) : bitcoin?.ibd ? (
+                  t('networkPage.syncingHeaders')
+                ) : bitcoin?.block_height != null ? (
+                  t('networkPage.liveTip')
+                ) : bitcoin ? (
+                  t('networkPage.noHeight')
+                ) : (
+                  t('networkPage.noNodeData')
+                )
+              }
+              hintDanger={bitcoinError}
+              icon={Activity}
+              color="#0ea5e9"
+            />
+          </motion.div>
+          <motion.div variants={fadeUp(0.1)}>
+            <StatCard
+              label={t('networkPage.statCalendars')}
+              value={
+                calsError
+                  ? '—'
+                  : calendars.length
+                    ? t('networkPage.calendarsUp', { up: calendarsUp, total: calendars.length })
+                    : '—'
+              }
+              hint={
+                calsError ? (
+                  <>
+                    {t('networkPage.calendarsLoadError')}
+                    {retryBtn()}
+                  </>
+                ) : loading && !cals ? (
+                  t('networkPage.loading')
+                ) : calendars.length === 0 ? (
+                  t('networkPage.noCalendarStatus')
+                ) : manyCalendarsDown ? (
+                  t('networkPage.calendarsDegraded')
+                ) : finneyDown ? (
+                  t('networkPage.finneyHint')
+                ) : (
+                  t('networkPage.calendarHealth')
+                )
+              }
+              hintDanger={calsError || manyCalendarsDown}
+              icon={Calendar}
+              color="#22d3a5"
+            />
+          </motion.div>
+        </motion.div>
       </section>
 
       <section className="mx-auto max-w-5xl px-4 pb-10 sm:px-6">
