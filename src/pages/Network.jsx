@@ -337,7 +337,7 @@ export default function Network() {
           whileInView={reduceMotion ? undefined : 'visible'}
           viewport={{ once: true, margin: '-40px' }}
         >
-          <motion.div variants={fadeUp(0)}>
+          <motion.div variants={fadeUp()}>
             <StatCard
               label={t('networkPage.stat24h')}
               value={stats?.stamps_created ?? stats?.stamps24h ?? '—'}
@@ -345,7 +345,7 @@ export default function Network() {
               icon={Fingerprint}
             />
           </motion.div>
-          <motion.div variants={fadeUp(0.05)}>
+          <motion.div variants={fadeUp()}>
             <StatCard
               label={t('networkPage.statBitcoin')}
               value={bitcoinError ? '—' : bitcoin?.source || '—'}
@@ -360,7 +360,7 @@ export default function Network() {
                 ) : bitcoin?.status === 'syncing' ? (
                   t('networkPage.ibdProgress', { pct: bitcoin.progress_pct ?? '—' })
                 ) : bitcoin?.block_height != null ? (
-                  t('networkPage.heightHint', { height: bitcoin.block_height.toLocaleString() })
+                  t('networkPage.heightHint', { height: bitcoin.block_height })
                 ) : bitcoin ? (
                   t('networkPage.noHeight')
                 ) : (
@@ -372,7 +372,7 @@ export default function Network() {
               color="#f97316"
             />
           </motion.div>
-          <motion.div variants={fadeUp(0.04)}>
+          <motion.div variants={fadeUp()}>
             <StatCard
               label={t('networkPage.statBlockHeight')}
               value={
@@ -418,7 +418,7 @@ export default function Network() {
               color="#0ea5e9"
             />
           </motion.div>
-          <motion.div variants={fadeUp(0.1)}>
+          <motion.div variants={fadeUp()}>
             <StatCard
               label={t('networkPage.statCalendars')}
               value={

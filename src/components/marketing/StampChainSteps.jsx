@@ -1,6 +1,11 @@
+import NumberFlow from '@number-flow/react'
+import { numberFlowTiming } from '../../lib/motion'
+
 /**
  * The three-step path: file stays, calendars write, our node checks.
- * The live tip sits inside the check step.
+ * The live tip sits inside the check step, rolled with NumberFlow under the
+ * shared Apple-grade tokens (ease.out, 420 ms) — respectMotionPreference is on
+ * by default, so under prefers-reduced-motion the tip lands instantly.
  */
 export default function StampChainSteps({ t, blockHeight }) {
   const steps = [
@@ -8,7 +13,8 @@ export default function StampChainSteps({ t, blockHeight }) {
     ['stepWrite', 'stepWriteBody'],
     ['stepCheck', 'stepCheckBody']
   ]
-  const tip = blockHeight ? Number(blockHeight).toLocaleString() : null
+  const tipValue = blockHeight != null && blockHeight !== '' ? Number(blockHeight) : null
+  const hasTip = tipValue != null && Number.isFinite(tipValue)
 
   return (
     <>
@@ -36,7 +42,17 @@ export default function StampChainSteps({ t, blockHeight }) {
                   style={{ color: 'var(--text-primary)' }}
                   data-testid="chain-tip"
                 >
-                  {tip ? `#${tip}` : '—'}
+                  {hasTip ? (
+                    <NumberFlow
+                      value={tipValue}
+                      prefix="#"
+                      format={{ useGrouping: true, maximumFractionDigits: 0 }}
+                      transformTiming={numberFlowTiming.transform}
+                      opacityTiming={numberFlowTiming.opacity}
+                    />
+                  ) : (
+                    '—'
+                  )}
                 </span>
                 <span
                   className="mt-1 block text-[9px] font-bold tracking-wider uppercase"
