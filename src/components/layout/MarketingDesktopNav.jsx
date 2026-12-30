@@ -293,6 +293,7 @@ export default function MarketingDesktopNav({ onDonate }) {
       {/* Mobile drawer. Opaque on the first frame. */}
       {navOpen && (
         <div
+          data-testid="mobile-nav-drawer"
           className="fixed inset-x-0 bottom-0 z-[99] md:hidden"
           style={{
             top: 'calc(3.5rem + env(safe-area-inset-top, 0px) + var(--satohash-health-banner-h, 0px))'

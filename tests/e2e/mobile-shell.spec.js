@@ -34,11 +34,17 @@ test.describe('Mobile shell', () => {
       const bottomNav = page.getByRole('navigation', { name: /Mobile navigation/i })
       await expect(bottomNav).toHaveCount(0)
 
-      // Open menu on marketing chrome
+      // Open menu on marketing chrome. The drawer is headed by the
+      // "Bitcoin Notary" kicker and the link list — it has no literal "Menu"
+      // text — so assert the real open state (aria-expanded + the drawer
+      // itself being on screen).
       const menuBtn = page.getByRole('button', { name: /open menu|close menu/i })
       if (await menuBtn.count()) {
         await menuBtn.first().click()
-        await expect(page.getByText(/^Menu$/).first()).toBeVisible({
+        await expect(menuBtn.first()).toHaveAttribute('aria-expanded', 'true', {
+          timeout: 5000
+        })
+        await expect(page.getByTestId('mobile-nav-drawer')).toBeVisible({
           timeout: 5000
         })
       }
